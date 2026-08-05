@@ -168,6 +168,8 @@ public class AppDbContext : DbContext
         {
             e.HasKey(x => new { x.UserId, x.Date });
             e.Property(x => x.UserId).HasMaxLength(32);
+            e.Property(x => x.Disturb).HasMaxLength(128);
+            e.Property(x => x.Source).HasMaxLength(16);
         });
     }
 }

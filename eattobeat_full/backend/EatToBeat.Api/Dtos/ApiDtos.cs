@@ -132,10 +132,21 @@ public record NotificationDto(
 public record BiometricDayInput(string Date, int? SleepMin, int? DeepMin, int? RemMin,
     int? RestingHr, int? Spo2, int? Steps);
 public record BiometricSyncRequest(List<BiometricDayInput> Days);
+
+/// <summary>
+/// 答题式主观录入（没有手表的用户）。SleepMin 由「几点睡 / 几点醒」算出，是唯一可如实获得的客观值；
+/// 其余各项均为主观量表，取值越大越好。刻意不去「估算」深睡/静息心率——那是假精度。
+/// </summary>
+public record BiometricManualInput(
+    string Date, int? SleepMin,
+    int SleepQuality, int Awakenings, int Morning, int Soreness, int Stress,
+    List<string>? Disturb);
+
 public record BodyStatusDto(
     bool HasData, string Date, int Recovery, string Word, int Delta,
     int? SleepMin, int? DeepMin, int? RestingHr, int? RestingHrDelta, int? Spo2, int? Steps,
-    string Confidence, int BaselineDays);
+    string Confidence, int BaselineDays,
+    string Source = "watch", int? SleepQuality = null, int? Morning = null);
 
 // 关注页：推荐关注 / 今天在吃头像条
 public record SuggestedUser(string Id, string Name, bool HasAvatar, string Tag, string Reason, bool Followed);

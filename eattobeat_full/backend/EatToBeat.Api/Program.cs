@@ -117,7 +117,10 @@ using (var scope = app.Services.CreateScope())
             PRIMARY KEY (`Id`), KEY `IX_Notifications_User` (`UserId`,`CreatedAt`)) CHARACTER SET=utf8mb4;",
         @"CREATE TABLE IF NOT EXISTS `Biometrics` (`UserId` varchar(32) NOT NULL, `Date` date NOT NULL,
             `SleepMin` int NULL, `DeepMin` int NULL, `RemMin` int NULL, `RestingHr` int NULL, `Spo2` int NULL,
-            `Steps` int NULL, `Recovery` int NULL, `UpdatedAt` datetime(6) NOT NULL,
+            `Steps` int NULL, `Recovery` int NULL,
+            `SleepQuality` int NULL, `Awakenings` int NULL, `Morning` int NULL, `Soreness` int NULL,
+            `Stress` int NULL, `Disturb` varchar(128) NULL, `Source` varchar(16) NULL,
+            `UpdatedAt` datetime(6) NOT NULL,
             PRIMARY KEY (`UserId`,`Date`)) CHARACTER SET=utf8mb4;",
     };
     foreach (var sql in ddl)
@@ -164,6 +167,29 @@ using (var scope = app.Services.CreateScope())
         }
     }
     catch (Exception ex) { app.Logger.LogWarning(ex, "Logs 列补建检查失败"); }
+    // 老库的 Biometrics 缺列时补（答题式主观录入用）
+    try
+    {
+        var cols = db.Database.SqlQueryRaw<string>(
+            "SELECT COLUMN_NAME AS Value FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'Biometrics'").ToList();
+        if (cols.Count > 0)
+        {
+            var need = new (string col, string ddl)[]
+            {
+                ("SleepQuality", "ALTER TABLE `Biometrics` ADD COLUMN `SleepQuality` int NULL;"),
+                ("Awakenings",   "ALTER TABLE `Biometrics` ADD COLUMN `Awakenings` int NULL;"),
+                ("Morning",      "ALTER TABLE `Biometrics` ADD COLUMN `Morning` int NULL;"),
+                ("Soreness",     "ALTER TABLE `Biometrics` ADD COLUMN `Soreness` int NULL;"),
+                ("Stress",       "ALTER TABLE `Biometrics` ADD COLUMN `Stress` int NULL;"),
+                ("Disturb",      "ALTER TABLE `Biometrics` ADD COLUMN `Disturb` varchar(128) NULL;"),
+                ("Source",       "ALTER TABLE `Biometrics` ADD COLUMN `Source` varchar(16) NULL;"),
+            };
+            foreach (var (col, alter) in need)
+                if (!cols.Contains(col, StringComparer.OrdinalIgnoreCase))
+                    db.Database.ExecuteSqlRaw(alter);
+        }
+    }
+    catch (Exception ex) { app.Logger.LogWarning(ex, "Biometrics 列补建检查失败"); }
 
     // 启动时打印短信验证模式，方便确认测试开关状态
     var authSvc = scope.ServiceProvider.GetRequiredService<AuthService>();
@@ -765,6 +791,13 @@ static DateOnly BjToday() => DateOnly.FromDateTime(DateTime.UtcNow.AddHours(8));
 app.MapPost("/api/biometrics/sync", async (BiometricService bio, ClaimsPrincipal u, BiometricSyncRequest req) =>
 {
     await bio.SyncAsync(Uid(u), req.Days ?? new());
+    return Results.Ok(await bio.StatusAsync(Uid(u), BjToday()));
+}).RequireAuthorization();
+
+// 答题式主观录入（无手表用户的唯一入口）：一次提交一天，随后立即返回重算后的状态
+app.MapPost("/api/biometrics/manual", async (BiometricService bio, ClaimsPrincipal u, BiometricManualInput req) =>
+{
+    await bio.SubmitManualAsync(Uid(u), req);
     return Results.Ok(await bio.StatusAsync(Uid(u), BjToday()));
 }).RequireAuthorization();
 

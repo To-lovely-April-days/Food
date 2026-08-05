@@ -10,7 +10,7 @@ import '../foods/ai_food_detail_page.dart';
 import '../foods/recipe_page.dart';
 import '../history/history_calendar_page.dart';
 import '../circle/post_detail_page.dart';
-import '../health/health_auth_page.dart';
+import 'recovery_quiz_page.dart';
 import '../../services/nudge_controller.dart';
 import '../../services/body_status_controller.dart';
 import '../../i18n/l10n.dart';
@@ -35,9 +35,8 @@ class TodayPageState extends State<TodayPage> {
   void initState() {
     super.initState();
     load();
-    // 身体状态：先显示后端已算好的，再后台读手表同步一次
+    // 身体状态：读取后端已算好的今日恢复力（数据来自每日答题录入）
     BodyStatusController.instance.loadCached();
-    BodyStatusController.instance.sync();
   }
 
   Future<void> load() async {
@@ -124,66 +123,37 @@ class TodayPageState extends State<TodayPage> {
     );
   }
 
-  // ===== 身体状态卡（可穿戴 · 恢复力）=====
+  // ===== 身体状态卡（恢复力 · 每日答题录入）=====
   Widget _bodyStatusCard() => ValueListenableBuilder<BodyStatus?>(
         valueListenable: BodyStatusController.instance.status,
-        builder: (_, s, __) => ValueListenableBuilder<bool>(
-          valueListenable: BodyStatusController.instance.connected,
-          builder: (_, conn, __) => Container(
-            margin: const EdgeInsets.only(bottom: 22),
-            padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
-            decoration: BoxDecoration(
-                border: Border.all(color: AppColors.cloud), borderRadius: BorderRadius.circular(14)),
-            child: s?.hasData == true
-                ? _bsData(s!)
-                : conn
-                    ? _bsWaiting()
-                    : _bsEmpty(),
-          ),
+        builder: (_, s, __) => Container(
+          margin: const EdgeInsets.only(bottom: 22),
+          padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
+          decoration: BoxDecoration(
+              border: Border.all(color: AppColors.cloud), borderRadius: BorderRadius.circular(14)),
+          child: s?.hasData == true ? _bsData(s!) : _bsEmpty(),
         ),
       );
 
-  // 已授权但手表还没有数据（新装 / 没戴表睡觉 / 小米运动健康还没同步）：
-  // 不退回「连接手表」，而是明确告诉用户「已连接，在等数据」，并给一个手动重新同步。
-  Widget _bsWaiting() => Row(children: [
-        Container(width: 38, height: 38,
-            decoration: BoxDecoration(color: AppColors.accent.withOpacity(.10), borderRadius: BorderRadius.circular(10)),
-            child: const Icon(Icons.watch_outlined, size: 20, color: AppColors.accent)),
-        const SizedBox(width: 12),
-        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [
-            Container(width: 6, height: 6,
-                decoration: const BoxDecoration(color: Color(0xFF00B386), shape: BoxShape.circle)),
-            const SizedBox(width: 6),
-            Text(tr('已连接 · 等待手表数据', 'Connected · waiting for data'),
-                style: AppText.body(14, color: AppColors.carbon, w: FontWeight.w500)),
-          ]),
-          const SizedBox(height: 3),
-          Text(tr('戴表睡一晚，或在小米运动健康里手动同步一次', 'Wear it overnight, or sync once in Mi Fitness'),
-              style: AppText.body(11.5, color: AppColors.pewter).copyWith(height: 1.4)),
-        ])),
-        const SizedBox(width: 8),
-        ValueListenableBuilder<bool>(
-          valueListenable: BodyStatusController.instance.syncing,
-          builder: (_, b, __) => GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: b ? null : () => BodyStatusController.instance.sync(force: true),
-            child: b
-                ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
-                : Container(
-                    padding: const EdgeInsets.all(7),
-                    decoration: BoxDecoration(color: AppColors.ash, borderRadius: BorderRadius.circular(9)),
-                    child: const Icon(Icons.refresh, size: 18, color: AppColors.graphite)),
-          ),
-        ),
-      ]);
+  Future<void> _openQuiz() async {
+    await Navigator.push(context, MaterialPageRoute(builder: (_) => const RecoveryQuizPage()));
+    if (mounted) BodyStatusController.instance.loadCached();
+  }
 
   Widget _bsData(BodyStatus s) {
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       Row(children: [
         Text(tr('身体状态', 'Body state'), style: AppText.body(13.5, color: AppColors.carbon, w: FontWeight.w500)),
         const Spacer(),
-        Text(tr('来自手表', 'From watch'), style: AppText.body(11.5, color: AppColors.silver)),
+        GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: _openQuiz,
+          child: Row(children: [
+            Text(tr('重新答题', 'Redo'), style: AppText.body(11.5, color: AppColors.accent)),
+            const SizedBox(width: 2),
+            const Icon(Icons.chevron_right, size: 15, color: AppColors.accent),
+          ]),
+        ),
       ]),
       const SizedBox(height: 12),
       Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -214,13 +184,16 @@ class TodayPageState extends State<TodayPage> {
       const SizedBox(height: 16),
       Row(children: [
         Expanded(child: _bsMetric(Icons.nightlight_round, tr('睡眠', 'Sleep'), s.sleepText,
-            s.deepMin != null ? tr('深睡 ${s.deepMin}m', 'deep ${s.deepMin}m') : '')),
+            s.deepMin != null ? tr('深睡 ${s.deepMin}m', 'deep ${s.deepMin}m') : s.qualityText)),
         Container(width: 1, height: 34, color: AppColors.cloud),
-        Expanded(child: _bsMetric(Icons.favorite_border, tr('静息心率', 'Resting HR'),
-            s.restingHr != null ? '${s.restingHr}${tr(' bpm', ' bpm')}' : '--',
-            s.restingHrDelta != null
-                ? '${s.restingHrDelta! > 0 ? '+' : ''}${s.restingHrDelta}${s.restingHrDelta! <= 0 ? tr(' · 更稳', ' · steady') : ''}'
-                : '')),
+        // 手表路径给静息心率；答题路径给醒来状态（不去伪造心率）
+        Expanded(child: s.source == 'watch'
+            ? _bsMetric(Icons.favorite_border, tr('静息心率', 'Resting HR'),
+                s.restingHr != null ? '${s.restingHr} bpm' : '--',
+                s.restingHrDelta != null
+                    ? '${s.restingHrDelta! > 0 ? '+' : ''}${s.restingHrDelta}${s.restingHrDelta! <= 0 ? tr(' · 更稳', ' · steady') : ''}'
+                    : '')
+            : _bsMetric(Icons.wb_sunny_outlined, tr('醒来状态', 'On waking'), s.morningText, '')),
       ]),
     ]);
   }
@@ -240,21 +213,17 @@ class TodayPageState extends State<TodayPage> {
 
   Widget _bsEmpty() => GestureDetector(
         behavior: HitTestBehavior.opaque,
-        onTap: () async {
-          await Navigator.push(context,
-              MaterialPageRoute(builder: (_) => const HealthAuthPage()));
-          if (mounted) BodyStatusController.instance.loadCached();
-        },
+        onTap: _openQuiz,
         child: Row(children: [
           Container(width: 38, height: 38,
               decoration: BoxDecoration(color: AppColors.accent.withOpacity(.10), borderRadius: BorderRadius.circular(10)),
-              child: const Icon(Icons.watch_outlined, size: 20, color: AppColors.accent)),
+              child: const Icon(Icons.wb_twilight, size: 20, color: AppColors.accent)),
           const SizedBox(width: 12),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('连接手表 · 身体状态', 'Connect watch · Body state'),
+            Text(tr('今日恢复力 · 7 题', 'Today\'s recovery · 7 questions'),
                 style: AppText.body(14, color: AppColors.carbon, w: FontWeight.w500)),
             const SizedBox(height: 3),
-            Text(tr('读取睡眠与静息心率，生成恢复力', 'Read sleep & resting HR to get recovery'),
+            Text(tr('答完约 20 秒，看看身体恢复得怎么样', 'About 20 seconds to see how recovered you are'),
                 style: AppText.body(11.5, color: AppColors.pewter)),
           ])),
           ValueListenableBuilder<bool>(

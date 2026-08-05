@@ -167,6 +167,15 @@ public class BiometricEntity
     public int? Spo2 { get; set; }         // 血氧 %
     public int? Steps { get; set; }        // 步数
     public int? Recovery { get; set; }     // 恢复力 0-100（服务端计算）
+    // —— 无手表时的答题式主观录入（每天一份，覆盖写）——
+    // 取值越大越好，便于统一归一化；null 表示该日未答题。
+    public int? SleepQuality { get; set; } // 0-3  很差 / 一般 / 还不错 / 很沉很香
+    public int? Awakenings { get; set; }   // 0-2  3次以上 / 1-2次 / 0次
+    public int? Morning { get; set; }      // 0-3  很疲惫 / 有点昏沉 / 还行 / 神清气爽
+    public int? Soreness { get; set; }     // 0-2  明显 / 轻微 / 没有
+    public int? Stress { get; set; }       // 0-2  紧绷 / 一般 / 放松
+    public string? Disturb { get; set; }   // 干扰因素 CSV：alcohol,caffeine,latemeal,intense,sick
+    public string? Source { get; set; }    // watch / manual（仅用于展示来源）
     public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
 }
 

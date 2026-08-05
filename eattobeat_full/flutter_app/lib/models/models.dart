@@ -385,13 +385,27 @@ class BodyStatus {
   final String date, word, confidence;
   final int recovery, delta, baselineDays;
   final int? sleepMin, deepMin, restingHr, restingHrDelta, spo2, steps;
+  final String source;               // watch / manual：恢复力由哪条路径算出
+  final int? sleepQuality, morning;  // 答题录入的两项，用于卡片展示
   BodyStatus(this.hasData, this.date, this.recovery, this.word, this.delta,
       this.sleepMin, this.deepMin, this.restingHr, this.restingHrDelta,
-      this.spo2, this.steps, this.confidence, this.baselineDays);
+      this.spo2, this.steps, this.confidence, this.baselineDays,
+      {this.source = 'manual', this.sleepQuality, this.morning});
   factory BodyStatus.fromJson(Map<String, dynamic> j) => BodyStatus(
         j['hasData'] ?? false, j['date'] ?? '', j['recovery'] ?? 0, j['word'] ?? '', j['delta'] ?? 0,
         j['sleepMin'], j['deepMin'], j['restingHr'], j['restingHrDelta'],
-        j['spo2'], j['steps'], j['confidence'] ?? 'low', j['baselineDays'] ?? 0);
+        j['spo2'], j['steps'], j['confidence'] ?? 'low', j['baselineDays'] ?? 0,
+        source: j['source'] ?? 'manual', sleepQuality: j['sleepQuality'], morning: j['morning']);
+
+  /// 主观量表两项的短语（卡片展示用）。索引与后端取值一致：越大越好。
+  static const List<String> _qualityZh = ['很差', '一般', '还不错', '很沉很香'];
+  static const List<String> _qualityEn = ['Poor', 'So-so', 'Good', 'Deep'];
+  static const List<String> _morningZh = ['很疲惫', '有点昏沉', '还行', '神清气爽'];
+  static const List<String> _morningEn = ['Exhausted', 'Groggy', 'Okay', 'Refreshed'];
+  static String _pick(int? i, List<String> zh, List<String> en) =>
+      i != null && i >= 0 && i < zh.length ? tr(zh[i], en[i]) : '--';
+  String get qualityText => _pick(sleepQuality, _qualityZh, _qualityEn);
+  String get morningText => _pick(morning, _morningZh, _morningEn);
 
   String get sleepText {
     if (sleepMin == null) return '--';

@@ -208,6 +208,28 @@ class ApiClient {
   // ---- 身体状态 · 可穿戴生物指标（P1）----
   Future<BodyStatus> syncBiometrics(List<Map<String, dynamic>> days) async =>
       BodyStatus.fromJson(await _post('/api/biometrics/sync', {'days': days}));
+  /// 答题式主观录入。sleepMin 由「几点睡 / 几点醒」算出，其余为主观量表（取值越大越好）。
+  Future<BodyStatus> submitManualBiometrics({
+    required String date,
+    int? sleepMin,
+    required int sleepQuality,
+    required int awakenings,
+    required int morning,
+    required int soreness,
+    required int stress,
+    required List<String> disturb,
+  }) async =>
+      BodyStatus.fromJson(await _post('/api/biometrics/manual', {
+        'date': date,
+        if (sleepMin != null) 'sleepMin': sleepMin,
+        'sleepQuality': sleepQuality,
+        'awakenings': awakenings,
+        'morning': morning,
+        'soreness': soreness,
+        'stress': stress,
+        'disturb': disturb,
+      }));
+
   Future<BodyStatus> bodyStatus({String? date}) async =>
       BodyStatus.fromJson(await _get('/api/biometrics/status', date != null ? {'date': date} : null));
 
