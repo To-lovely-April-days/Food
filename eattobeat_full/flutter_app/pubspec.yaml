@@ -1,0 +1,45 @@
+name: eattobeat
+description: 吃了么 · 5×5×5 健康防御系统
+publish_to: 'none'
+version: 1.5.0+7
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+  shared_preferences: ^2.2.0
+  image_picker: ^1.1.2
+  flutter_svg: ^2.0.10
+  flutter_ali_auth: ^0.7.0
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  app_settings: ^7.0.0
+  package_info_plus: ^8.0.0
+  url_launcher: ^6.3.0
+  health: ^11.1.1        # Health Connect(安卓) / HealthKit(iOS) 读睡眠·心率·血氧·步数
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# 应用图标：dart run flutter_launcher_icons 生成各平台尺寸
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/brand/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/brand/app_icon_fg.png"
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/food/
+    - assets/system/
+    - assets/brand/

@@ -1,0 +1,143 @@
+# ===== 敏感配置(务必不要提交)=====
+# 数据库连接串、API Key 等都在这里,提交后会永久留在 Git 历史里
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.json
+*.env
+.env
+.env.*
+!.env.example
+
+# 保留一份不含密钥的模板供他人参考(取反,允许提交)
+!appsettings.example.json
+
+
+# ===== .NET / C# 编译产物 =====
+bin/
+obj/
+out/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# 发布输出
+publish/
+[Pp]ublish[Oo]utput/
+*.publishsettings
+PublishScripts/
+
+# Visual Studio 本地文件
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+*.svclog
+*.scc
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+# 测试与分析结果
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+
+# ===== Flutter / Dart =====
+# 全部不锚定路径,项目嵌在任意层级(如 eattobeat_full/flutter_app/)都能匹配
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/flutter_app/build/
+
+# 注意:pubspec.lock 应当提交(锁定依赖版本),故不忽略
+
+# Android
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/.cxx/
+*.jks
+*.keystore
+key.properties
+
+# iOS / macOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+
+# Web / Windows / Linux 桌面构建产物
+**/web/build/
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+
+# ===== 数据库文件(SQLite 等本地库不提交)=====
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+
+# ===== 用户上传内容 =====
+# 如果 wwwroot 下有用户上传的图片,取消下面这行的注释
+# **/wwwroot/uploads/
+
+
+# ===== 操作系统与编辑器杂项 =====
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+*.swp
+*.swo
+*.bak
+*.tmp

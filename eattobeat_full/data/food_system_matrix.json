@@ -1,0 +1,2654 @@
+{
+  "杏仁": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "凤尾鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "苹果皮": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "苹果（澳洲青苹、蛇果、斑皮苹果）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "杏": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "北极红点鲑": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "芝麻菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "竹笋": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "大麦": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "啤酒": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "比利时菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "大眼金枪鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "黑鲈鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "黑豆": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "黑李子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "黑覆盆子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "红茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "黑莓": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蓝莓": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蓝莓干": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蓝鳍金枪鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "青鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "小白菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "腌鲻鱼卵": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "西蓝花": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "球花甘蓝": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "卷心菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "卡芒贝尔奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "刺山柑": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "胡萝卜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "腰果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "花椰菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鱼子酱（鲟鱼）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "洋甘菊茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "樱桃": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "樱桃干": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "圣女果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "栗子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "奇亚籽": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鸡肉（深色肉）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "辣椒": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "肉桂": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "苹果浊汁": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "鸟蛤": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "咖啡": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蔓越莓": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蔓越莓干": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "黑巧克力": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "东方牡蛎": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "埃丹奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "茄子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "埃门塔尔奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "阔叶菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蕨菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鱼卵（三文鱼）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "亚麻籽": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "卷叶菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "人参": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "豪达奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "鲻鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "绿茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "番石榴": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鳕鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "大比目鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "伊比利亚橡果火腿": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "亚尔斯贝格奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "茉莉花茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "海鲂": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "羽衣甘蓝": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "韩国泡菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "奇异果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "甘草": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "荔枝": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "夏威夷果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "鲭鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "杧果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "菲律宾蛤仔": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "地中海鲈鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "明斯特奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "菜豆": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "油桃": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "橄榄油（特级初榨橄榄油）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "洋葱": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "乌龙茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "牛至": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "太平洋牡蛎": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "桃": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "碧根果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "薄荷": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "松子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "粉红葡萄柚": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "开心果": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "李子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "石榴": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鲳鲹鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "帕尔马火腿": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "南瓜子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "绿叶菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "红菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "虹鳟鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "覆盆子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "红黑皮番茄": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "红鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "红叶莴苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "红鲻鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "红葡萄酒（赤霞珠、品丽珠、味而多）": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "罗马花椰菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "迷迭香": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "芜菁甘蓝": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "三文鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "圣马扎诺番茄": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "沙丁鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "德国酸菜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "海鲷": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "海参": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "煎茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "芝麻": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "大豆": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "刺龙虾": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "西葫芦花": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "墨鱼汁": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "斯蒂尔顿奶酪": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "草莓": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "无核葡萄干": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "葵花子": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "剑鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "橘红色番茄": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "特雷维索菊苣": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "铁观音绿茶": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    }
+  ],
+  "金枪鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "姜黄": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "芜菁": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "核桃": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "西瓜": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "黄尾鱼": [
+    {
+      "system": "angiogenesis",
+      "effect": "anti"
+    },
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "芦笋": [
+    {
+      "system": "angiogenesis",
+      "effect": "pro"
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "苦瓜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "黑果腺肋花楸": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "芹菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "中国芹菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "芥蓝": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "康科德葡萄汁": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "枸杞": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "葡萄": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "四季豆": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "芥菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "桃子": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "花生": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "柿子": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "紫土豆": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "蛏子": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "米糠": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "藏红花": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "海鲈": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "菠菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "牛皮菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "百里香": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "松露": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "山葵": [
+    {
+      "system": "regeneration",
+      "effect": null
+    }
+  ],
+  "西洋菜": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "全谷物": [
+    {
+      "system": "regeneration",
+      "effect": null
+    },
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "鸡油菌": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "鹰嘴豆": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "蔓越莓汁": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "金针菇": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "小扁豆": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "猴头菇": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "舞茸": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "羊肚菌": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "平菇": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "中国泡菜": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "帕尔马干酪": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "豌豆": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "石榴汁": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "牛肝菌": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "裸麦粗面包": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "香菇": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "酸面包": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "番茄": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "白蘑菇": [
+    {
+      "system": "microbiome",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "酸奶": [
+    {
+      "system": "microbiome",
+      "effect": null
+    }
+  ],
+  "针叶樱桃": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "杏仁酱": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "罗勒": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "巴西坚果": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "西蓝花苗": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "卡姆果": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "腰果酱": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "葡萄柚": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "榛子": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "马郁兰": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "混合浆果汁": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "橙汁": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "橙子": [
+    {
+      "system": "dna",
+      "effect": null
+    },
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "蚝油": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "番木瓜": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "花生酱": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "鼠尾草": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "西葫芦籽": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "芝麻酱": [
+    {
+      "system": "dna",
+      "effect": null
+    }
+  ],
+  "陈年大蒜": [
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ],
+  "黑莓干": [
+    {
+      "system": "immunity",
+      "effect": null
+    }
+  ]
+}

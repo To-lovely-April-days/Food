@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "description": "《吃出自愈力》(William Li, Eat to Beat Disease) 食物数据库样本。字段说明见 data/schema.md。why/evidence 均为依据原书科学事实重新组织的中文表述，规避原文版权。",
+    "version": "0.1.0-sample",
+    "systems": {
+      "angiogenesis": "血管生成（effect: anti=饿死疾病/抗血管, pro=促进愈合/刺激血管）",
+      "regeneration": "再生（干细胞与组织修复）",
+      "microbiome": "微生物组（肠道菌群）",
+      "dna": "DNA 保护",
+      "immunity": "免疫"
+    }
+  },
+  "foods": [
+    {
+      "id": "soybean",
+      "name_cn": "大豆",
+      "name_en": "Soybean",
+      "aliases": ["毛豆", "豆腐", "味噌", "纳豆", "豆浆", "豆豉"],
+      "category": "豆类",
+      "systems": [
+        { "system": "angiogenesis", "effect": "anti", "strength": "strong" }
+      ],
+      "bioactives": ["异黄酮", "染料木黄酮(genistein)", "大豆素(daidzein)", "雌马酚"],
+      "why": "大豆异黄酮被人体少量吸收后具有抗血管生成活性，可抑制肿瘤新生血管、阻止动脉粥样硬化斑块生长，从而与较低的乳腺癌、前列腺癌和冠心病风险相关。其植物雌激素在人体中起抗雌激素作用，并不会增加乳腺癌风险。",
+      "evidence": [
+        {
+          "study": "上海乳腺癌生存研究",
+          "institution": "范德比尔特大学",
+          "sample": "5042 名乳腺癌幸存者，随访约 4 年",
+          "finding": "大豆摄入量最高者，癌症复发风险降低约 32%，死亡风险降低约 29%（雌激素受体阳性与阴性均成立）",
+          "ref_note": 14
+        },
+        {
+          "study": "亚洲人群流行病学研究",
+          "finding": "食用大豆使心血管疾病风险降低约 16%",
+          "ref_note": 12
+        },
+        {
+          "study": "血管生成基金会实验室研究",
+          "finding": "染料木黄酮浓缩多糖(GCP)对人类血管细胞具强抗血管生成活性，并可直接杀死前列腺癌细胞与淋巴瘤细胞",
+          "ref_note": 10
+        }
+      ],
+      "dosage": "亚洲人群研究中相关获益约对应每天 10 克大豆蛋白（如 1 杯豆浆 / 半块豆腐 / 一把毛豆）",
+      "source": { "chapter": 6, "page": 131 }
+    },
+    {
+      "id": "green_tea",
+      "name_cn": "绿茶",
+      "name_en": "Green Tea",
+      "aliases": ["煎茶", "茉莉花茶", "乌龙茶", "铁观音绿茶"],
+      "category": "饮品",
+      "systems": [
+        { "system": "angiogenesis", "effect": "anti", "strength": "strong" },
+        { "system": "immunity", "effect": null, "strength": "moderate" }
+      ],
+      "bioactives": ["表没食子儿茶素没食子酸酯(EGCG)", "儿茶素", "多酚"],
+      "why": "绿茶中的 EGCG 含量约为红茶的 16 倍，可减少有害的血管生成与肿瘤生长、降低血压、改善血脂，并帮助恢复免疫细胞稳态，兼具抗氧化与抗炎作用。日本煎茶与中国茉莉花茶混合饮用时抗血管生成效力会出现协同增强。",
+      "evidence": [
+        {
+          "study": "绿茶与结肠癌流行病学研究",
+          "finding": "每天喝 2~3 杯绿茶可使患结肠癌风险降低约 44%",
+          "ref_note": 52
+        },
+        {
+          "study": "血管生成基金会茶饮协同研究",
+          "finding": "煎茶与茉莉花茶混合后，抗血管生成效力比单独一种高出一倍多",
+          "ref_note": null
+        }
+      ],
+      "dosage": "每天 2~3 杯；散装茶叶更易控制浓度，购买够喝 1~2 个月的量以保新鲜",
+      "source": { "chapter": 6, "page": 137 }
+    },
+    {
+      "id": "red_wine",
+      "name_cn": "红葡萄酒",
+      "name_en": "Red Wine",
+      "aliases": ["赤霞珠", "品丽珠", "味而多"],
+      "category": "饮品",
+      "systems": [
+        { "system": "angiogenesis", "effect": "anti", "strength": "moderate" }
+      ],
+      "bioactives": ["白藜芦醇", "儿茶素", "没食子酸", "芦丁", "槲皮素", "咖啡酸"],
+      "why": "红葡萄酒富含白藜芦醇等多酚，具有抗血管生成与抗癌活性，并对心血管有益。葡萄品种、产地与年份会影响其活性；血管生成基金会测试发现抗血管生成最强的是赤霞珠、品丽珠和味而多。",
+      "evidence": [
+        {
+          "study": "欧洲癌症与营养前瞻性调查-诺福克研究 (EPIC-Norfolk)",
+          "sample": "24244 人长期随访",
+          "finding": "支持适量葡萄酒摄入与较低癌症风险相关（详见原书）",
+          "ref_note": null
+        },
+        {
+          "study": "血管生成基金会葡萄酒品种研究",
+          "finding": "同一酒庄、同年份、同产地的 6 种葡萄酒中，赤霞珠、品丽珠、味而多抗血管生成活性最强",
+          "ref_note": null
+        }
+      ],
+      "dosage": "适量饮用（原书建议见第十五章食物剂量）；不饮酒者不建议为此开始饮酒",
+      "source": { "chapter": 6, "page": 139 }
+    }
+  ]
+}

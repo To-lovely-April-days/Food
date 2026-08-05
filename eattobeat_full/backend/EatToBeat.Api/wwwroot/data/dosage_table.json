@@ -1,0 +1,344 @@
+{
+ "_meta": {
+  "title": "食物、剂量及其所影响的疾病（食物剂量表）",
+  "source": "威廉·李《吃出自愈力》第十五章，原书第438–440页（人工誊清自图片）",
+  "columns": [
+   "food 食物/饮料",
+   "dose 人体剂量",
+   "disease 疾病"
+  ],
+  "note": "estimated=true 表示原书标注 * ——根据一项临床前研究计算得出的同等剂量；剂量针对特定疾病，非通用建议；改变饮食前请遵循 general_cautions。"
+ },
+ "rows": [
+  {
+   "food": "苹果",
+   "dose": "每天1~2个",
+   "disease": "膀胱癌",
+   "estimated": false
+  },
+  {
+   "food": "苹果",
+   "dose": "每天1~2个",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "杏",
+   "dose": "每天2个",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "杏",
+   "dose": "每天2个",
+   "disease": "头颈癌",
+   "estimated": false
+  },
+  {
+   "food": "竹笋",
+   "dose": "每天1/3杯",
+   "disease": "代谢综合征/肥胖",
+   "estimated": false
+  },
+  {
+   "food": "啤酒",
+   "dose": "每天1杯",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "啤酒",
+   "dose": "每天1杯",
+   "disease": "冠心病",
+   "estimated": false
+  },
+  {
+   "food": "啤酒",
+   "dose": "每周5杯",
+   "disease": "肾癌",
+   "estimated": false
+  },
+  {
+   "food": "啤酒",
+   "dose": "每天1~2杯",
+   "disease": "痴呆",
+   "estimated": false
+  },
+  {
+   "food": "黑覆盆子",
+   "dose": "每天2杯",
+   "disease": "巴雷特食管",
+   "estimated": false
+  },
+  {
+   "food": "黑覆盆子",
+   "dose": "每天7杯",
+   "disease": "膀胱癌",
+   "estimated": true
+  },
+  {
+   "food": "黑覆盆子",
+   "dose": "每天4颗",
+   "disease": "心血管疾病",
+   "estimated": false
+  },
+  {
+   "food": "红茶",
+   "dose": "每天2杯",
+   "disease": "高血压",
+   "estimated": false
+  },
+  {
+   "food": "黑莓",
+   "dose": "每天5.5杯",
+   "disease": "膀胱癌",
+   "estimated": true
+  },
+  {
+   "food": "蓝莓",
+   "dose": "每周1杯",
+   "disease": "乳腺癌",
+   "estimated": false
+  },
+  {
+   "food": "青鱼",
+   "dose": "每周1+份",
+   "disease": "年龄相关性黄斑变性",
+   "estimated": false
+  },
+  {
+   "food": "青鱼",
+   "dose": "每天3.5盎司",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "西蓝花",
+   "dose": "每周1~2杯",
+   "disease": "乳腺癌",
+   "estimated": false
+  },
+  {
+   "food": "西蓝花",
+   "dose": "每周1~2杯",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "西蓝花",
+   "dose": "每天2杯",
+   "disease": "系统性红斑狼疮",
+   "estimated": false
+  },
+  {
+   "food": "腰果",
+   "dose": "每天26颗",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "樱桃",
+   "dose": "每天2颗",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "樱桃",
+   "dose": "每天2颗",
+   "disease": "头颈癌",
+   "estimated": false
+  },
+  {
+   "food": "圣女果",
+   "dose": "每天8杯鲜果",
+   "disease": "系统性红斑狼疮",
+   "estimated": false
+  },
+  {
+   "food": "栗子",
+   "dose": "每天1.7盎司",
+   "disease": "膀胱癌",
+   "estimated": true
+  },
+  {
+   "food": "咖啡",
+   "dose": "每天2杯以上",
+   "disease": "心肌梗死",
+   "estimated": false
+  },
+  {
+   "food": "黑巧克力",
+   "dose": "每天375毫克黄酮类化合物（1包可维诺）",
+   "disease": "冠心病",
+   "estimated": false
+  },
+  {
+   "food": "深色肉鸡",
+   "dose": "每天约1只鸡小腿/鸡大腿（100克）",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "埃丹奶酪",
+   "dose": "每天2片",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "毛豆",
+   "dose": "每天1.2杯",
+   "disease": "乳腺癌",
+   "estimated": false
+  },
+  {
+   "food": "发酵韩国泡菜",
+   "dose": "每天1.2杯",
+   "disease": "代谢综合征/肥胖",
+   "estimated": false
+  },
+  {
+   "food": "富含多不饱和脂肪酸的鱼类和贝类",
+   "dose": "每天3盎司",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "富含多不饱和脂肪酸的鱼类和贝类",
+   "dose": "每天3盎司",
+   "disease": "乳腺癌",
+   "estimated": false
+  },
+  {
+   "food": "绿茶",
+   "dose": "每天2~3杯",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "绿茶",
+   "dose": "每天4杯",
+   "disease": "心血管疾病",
+   "estimated": false
+  },
+  {
+   "food": "绿茶",
+   "dose": "每天4~5杯",
+   "disease": "系统性红斑狼疮",
+   "estimated": false
+  },
+  {
+   "food": "绿茶",
+   "dose": "每天4~5杯",
+   "disease": "多发性硬化",
+   "estimated": false
+  },
+  {
+   "food": "绿茶",
+   "dose": "每天4~5杯",
+   "disease": "类风湿关节炎",
+   "estimated": false
+  },
+  {
+   "food": "韩国泡菜",
+   "dose": "每天1.2杯",
+   "disease": "高血压",
+   "estimated": false
+  },
+  {
+   "food": "夏威夷果",
+   "dose": "每天17颗",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "鲭鱼",
+   "dose": "每周1+份",
+   "disease": "年龄相关性黄斑变性",
+   "estimated": false
+  },
+  {
+   "food": "鲭鱼",
+   "dose": "每天3.5盎司",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "杧果",
+   "dose": "每天2个",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "杧果",
+   "dose": "每天2个",
+   "disease": "头颈癌",
+   "estimated": false
+  },
+  {
+   "food": "油桃",
+   "dose": "每天2个",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "油桃",
+   "dose": "每天2个",
+   "disease": "头颈癌",
+   "estimated": false
+  },
+  {
+   "food": "橄榄油",
+   "dose": "每天3~4汤匙",
+   "disease": "乳腺癌",
+   "estimated": false
+  },
+  {
+   "food": "橄榄油",
+   "dose": "每天3~4汤匙",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "橄榄油",
+   "dose": "每天3~4汤匙",
+   "disease": "喉癌",
+   "estimated": false
+  },
+  {
+   "food": "橙子",
+   "dose": "每天1.5个",
+   "disease": "系统性红斑狼疮",
+   "estimated": false
+  },
+  {
+   "food": "桃子",
+   "dose": "每天2个",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "桃子",
+   "dose": "每天2个",
+   "disease": "头颈癌",
+   "estimated": false
+  },
+  {
+   "food": "松子",
+   "dose": "每天1/4杯",
+   "disease": "结直肠癌",
+   "estimated": false
+  },
+  {
+   "food": "李子",
+   "dose": "每天2个",
+   "disease": "食管癌",
+   "estimated": false
+  },
+  {
+   "food": "李子",
+   "dose": "每天2个",
+   "disease": "头颈癌",
+   "estimated": false
+  }
+ ]
+}

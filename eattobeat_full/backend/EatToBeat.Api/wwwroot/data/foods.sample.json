@@ -1,0 +1,959 @@
+{
+  "_meta": {
+    "description": "《吃出自愈力》(William Li, Eat to Beat Disease) 食物数据库样本。字段说明见 data/schema.md。why/evidence 均为依据原书科学事实重新组织的中文表述，规避原文版权。",
+    "version": "0.1.0-sample",
+    "systems": {
+      "angiogenesis": "血管生成（effect: anti=饿死疾病/抗血管, pro=促进愈合/刺激血管）",
+      "regeneration": "再生（干细胞与组织修复）",
+      "microbiome": "微生物组（肠道菌群）",
+      "dna": "DNA 保护",
+      "immunity": "免疫"
+    }
+  },
+  "foods": [
+    {
+      "id": "soybean",
+      "name_cn": "大豆",
+      "name_en": "Soybean",
+      "aliases": [
+        "毛豆",
+        "豆腐",
+        "味噌",
+        "纳豆",
+        "豆浆",
+        "豆豉"
+      ],
+      "category": "豆类",
+      "systems": [
+        {
+          "system": "angiogenesis",
+          "effect": "anti",
+          "strength": "strong"
+        }
+      ],
+      "bioactives": [
+        "异黄酮",
+        "染料木黄酮(genistein)",
+        "大豆素(daidzein)",
+        "雌马酚"
+      ],
+      "why": "大豆异黄酮被人体少量吸收后具有抗血管生成活性，可抑制肿瘤新生血管、阻止动脉粥样硬化斑块生长，从而与较低的乳腺癌、前列腺癌和冠心病风险相关。其植物雌激素在人体中起抗雌激素作用，并不会增加乳腺癌风险。",
+      "evidence": [
+        {
+          "study": "上海乳腺癌生存研究",
+          "institution": "范德比尔特大学",
+          "sample": "5042 名乳腺癌幸存者，随访约 4 年",
+          "finding": "大豆摄入量最高者，癌症复发风险降低约 32%，死亡风险降低约 29%（雌激素受体阳性与阴性均成立）",
+          "ref_note": 14
+        },
+        {
+          "study": "亚洲人群流行病学研究",
+          "finding": "食用大豆使心血管疾病风险降低约 16%",
+          "ref_note": 12
+        },
+        {
+          "study": "血管生成基金会实验室研究",
+          "finding": "染料木黄酮浓缩多糖(GCP)对人类血管细胞具强抗血管生成活性，并可直接杀死前列腺癌细胞与淋巴瘤细胞",
+          "ref_note": 10
+        }
+      ],
+      "dosage": "亚洲人群研究中相关获益约对应每天 10 克大豆蛋白（如 1 杯豆浆 / 半块豆腐 / 一把毛豆）",
+      "source": {
+        "chapter": 6,
+        "page": 131
+      }
+    },
+    {
+      "id": "green_tea",
+      "name_cn": "绿茶",
+      "name_en": "Green Tea",
+      "aliases": [
+        "煎茶",
+        "茉莉花茶",
+        "乌龙茶",
+        "铁观音绿茶"
+      ],
+      "category": "饮品",
+      "systems": [
+        {
+          "system": "angiogenesis",
+          "effect": "anti",
+          "strength": "strong"
+        },
+        {
+          "system": "immunity",
+          "effect": null,
+          "strength": "moderate"
+        }
+      ],
+      "bioactives": [
+        "表没食子儿茶素没食子酸酯(EGCG)",
+        "儿茶素",
+        "多酚"
+      ],
+      "why": "绿茶中的 EGCG 含量约为红茶的 16 倍，可减少有害的血管生成与肿瘤生长、降低血压、改善血脂，并帮助恢复免疫细胞稳态，兼具抗氧化与抗炎作用。日本煎茶与中国茉莉花茶混合饮用时抗血管生成效力会出现协同增强。",
+      "evidence": [
+        {
+          "study": "绿茶与结肠癌流行病学研究",
+          "finding": "每天喝 2~3 杯绿茶可使患结肠癌风险降低约 44%",
+          "ref_note": 52
+        },
+        {
+          "study": "血管生成基金会茶饮协同研究",
+          "finding": "煎茶与茉莉花茶混合后，抗血管生成效力比单独一种高出一倍多",
+          "ref_note": null
+        }
+      ],
+      "dosage": "每天 2~3 杯；散装茶叶更易控制浓度，购买够喝 1~2 个月的量以保新鲜",
+      "source": {
+        "chapter": 6,
+        "page": 137
+      }
+    },
+    {
+      "id": "red_wine",
+      "name_cn": "红葡萄酒",
+      "name_en": "Red Wine",
+      "aliases": [
+        "赤霞珠",
+        "品丽珠",
+        "味而多"
+      ],
+      "category": "饮品",
+      "systems": [
+        {
+          "system": "angiogenesis",
+          "effect": "anti",
+          "strength": "moderate"
+        }
+      ],
+      "bioactives": [
+        "白藜芦醇",
+        "儿茶素",
+        "没食子酸",
+        "芦丁",
+        "槲皮素",
+        "咖啡酸"
+      ],
+      "why": "红葡萄酒富含白藜芦醇等多酚，具有抗血管生成与抗癌活性，并对心血管有益。葡萄品种、产地与年份会影响其活性；血管生成基金会测试发现抗血管生成最强的是赤霞珠、品丽珠和味而多。",
+      "evidence": [
+        {
+          "study": "欧洲癌症与营养前瞻性调查-诺福克研究 (EPIC-Norfolk)",
+          "sample": "24244 人长期随访",
+          "finding": "支持适量葡萄酒摄入与较低癌症风险相关（详见原书）",
+          "ref_note": null
+        },
+        {
+          "study": "血管生成基金会葡萄酒品种研究",
+          "finding": "同一酒庄、同年份、同产地的 6 种葡萄酒中，赤霞珠、品丽珠、味而多抗血管生成活性最强",
+          "ref_note": null
+        }
+      ],
+      "dosage": "适量饮用（原书建议见第十五章食物剂量）；不饮酒者不建议为此开始饮酒",
+      "source": {
+        "chapter": 6,
+        "page": 139
+      }
+    },
+    {
+      "name_cn": "杏仁",
+      "name_en": "Almond"
+    },
+    {
+      "name_cn": "凤尾鱼",
+      "name_en": "Anchovy"
+    },
+    {
+      "name_cn": "苹果皮",
+      "name_en": "Apple peel"
+    },
+    {
+      "name_cn": "苹果（澳洲青苹、蛇果、斑皮苹果）",
+      "name_en": "Apple"
+    },
+    {
+      "name_cn": "杏",
+      "name_en": "Apricot"
+    },
+    {
+      "name_cn": "北极红点鲑",
+      "name_en": "Arctic char"
+    },
+    {
+      "name_cn": "芝麻菜",
+      "name_en": "Arugula"
+    },
+    {
+      "name_cn": "竹笋",
+      "name_en": "Bamboo shoots"
+    },
+    {
+      "name_cn": "大麦",
+      "name_en": "Barley"
+    },
+    {
+      "name_cn": "啤酒",
+      "name_en": "Beer"
+    },
+    {
+      "name_cn": "比利时菊苣",
+      "name_en": "Belgian endive"
+    },
+    {
+      "name_cn": "大眼金枪鱼",
+      "name_en": "Bigeye tuna"
+    },
+    {
+      "name_cn": "黑鲈鱼",
+      "name_en": "Black bass"
+    },
+    {
+      "name_cn": "黑豆",
+      "name_en": "Black beans"
+    },
+    {
+      "name_cn": "黑李子",
+      "name_en": "Black plum"
+    },
+    {
+      "name_cn": "黑覆盆子",
+      "name_en": "Black raspberry"
+    },
+    {
+      "name_cn": "红茶",
+      "name_en": "Black tea"
+    },
+    {
+      "name_cn": "黑莓",
+      "name_en": "Blackberry"
+    },
+    {
+      "name_cn": "蓝莓",
+      "name_en": "Blueberry"
+    },
+    {
+      "name_cn": "蓝莓干",
+      "name_en": "Dried blueberry"
+    },
+    {
+      "name_cn": "蓝鳍金枪鱼",
+      "name_en": "Bluefin tuna"
+    },
+    {
+      "name_cn": "青鱼",
+      "name_en": "Bluefish"
+    },
+    {
+      "name_cn": "小白菜",
+      "name_en": "Bok choy"
+    },
+    {
+      "name_cn": "腌鲻鱼卵",
+      "name_en": "Bottarga"
+    },
+    {
+      "name_cn": "西蓝花",
+      "name_en": "Broccoli"
+    },
+    {
+      "name_cn": "球花甘蓝",
+      "name_en": "Broccoli rabe"
+    },
+    {
+      "name_cn": "卷心菜",
+      "name_en": "Cabbage"
+    },
+    {
+      "name_cn": "卡芒贝尔奶酪",
+      "name_en": "Camembert cheese"
+    },
+    {
+      "name_cn": "刺山柑",
+      "name_en": "Capers"
+    },
+    {
+      "name_cn": "胡萝卜",
+      "name_en": "Carrot"
+    },
+    {
+      "name_cn": "腰果",
+      "name_en": "Cashew"
+    },
+    {
+      "name_cn": "花椰菜",
+      "name_en": "Cauliflower"
+    },
+    {
+      "name_cn": "鱼子酱（鲟鱼）",
+      "name_en": "Caviar (sturgeon)"
+    },
+    {
+      "name_cn": "洋甘菊茶",
+      "name_en": "Chamomile tea"
+    },
+    {
+      "name_cn": "樱桃",
+      "name_en": "Cherry"
+    },
+    {
+      "name_cn": "樱桃干",
+      "name_en": "Dried cherry"
+    },
+    {
+      "name_cn": "圣女果",
+      "name_en": "Cherry tomato"
+    },
+    {
+      "name_cn": "栗子",
+      "name_en": "Chestnut"
+    },
+    {
+      "name_cn": "奇亚籽",
+      "name_en": "Chia seeds"
+    },
+    {
+      "name_cn": "鸡肉（深色肉）",
+      "name_en": "Chicken (dark meat)"
+    },
+    {
+      "name_cn": "辣椒",
+      "name_en": "Chili pepper"
+    },
+    {
+      "name_cn": "肉桂",
+      "name_en": "Cinnamon"
+    },
+    {
+      "name_cn": "苹果浊汁",
+      "name_en": "Cloudy apple juice"
+    },
+    {
+      "name_cn": "鸟蛤",
+      "name_en": "Cockles"
+    },
+    {
+      "name_cn": "咖啡",
+      "name_en": "Coffee"
+    },
+    {
+      "name_cn": "蔓越莓",
+      "name_en": "Cranberry"
+    },
+    {
+      "name_cn": "蔓越莓干",
+      "name_en": "Dried cranberry"
+    },
+    {
+      "name_cn": "黑巧克力",
+      "name_en": "Dark chocolate"
+    },
+    {
+      "name_cn": "东方牡蛎",
+      "name_en": "Eastern oyster"
+    },
+    {
+      "name_cn": "埃丹奶酪",
+      "name_en": "Edam cheese"
+    },
+    {
+      "name_cn": "茄子",
+      "name_en": "Eggplant"
+    },
+    {
+      "name_cn": "埃门塔尔奶酪",
+      "name_en": "Emmental cheese"
+    },
+    {
+      "name_cn": "阔叶菊苣",
+      "name_en": "Escarole"
+    },
+    {
+      "name_cn": "蕨菜",
+      "name_en": "Fiddlehead fern"
+    },
+    {
+      "name_cn": "鱼卵（三文鱼）",
+      "name_en": "Salmon roe"
+    },
+    {
+      "name_cn": "亚麻籽",
+      "name_en": "Flaxseed"
+    },
+    {
+      "name_cn": "卷叶菊苣",
+      "name_en": "Curly endive"
+    },
+    {
+      "name_cn": "人参",
+      "name_en": "Ginseng"
+    },
+    {
+      "name_cn": "豪达奶酪",
+      "name_en": "Gouda cheese"
+    },
+    {
+      "name_cn": "鲻鱼",
+      "name_en": "Mullet"
+    },
+    {
+      "name_cn": "番石榴",
+      "name_en": "Guava"
+    },
+    {
+      "name_cn": "鳕鱼",
+      "name_en": "Cod"
+    },
+    {
+      "name_cn": "大比目鱼",
+      "name_en": "Halibut"
+    },
+    {
+      "name_cn": "伊比利亚橡果火腿",
+      "name_en": "Ibérico ham"
+    },
+    {
+      "name_cn": "亚尔斯贝格奶酪",
+      "name_en": "Jarlsberg cheese"
+    },
+    {
+      "name_cn": "茉莉花茶",
+      "name_en": "Jasmine tea"
+    },
+    {
+      "name_cn": "海鲂",
+      "name_en": "John Dory"
+    },
+    {
+      "name_cn": "羽衣甘蓝",
+      "name_en": "Kale"
+    },
+    {
+      "name_cn": "韩国泡菜",
+      "name_en": "Kimchi"
+    },
+    {
+      "name_cn": "奇异果",
+      "name_en": "Kiwi"
+    },
+    {
+      "name_cn": "甘草",
+      "name_en": "Licorice"
+    },
+    {
+      "name_cn": "荔枝",
+      "name_en": "Lychee"
+    },
+    {
+      "name_cn": "夏威夷果",
+      "name_en": "Macadamia"
+    },
+    {
+      "name_cn": "鲭鱼",
+      "name_en": "Mackerel"
+    },
+    {
+      "name_cn": "杧果",
+      "name_en": "Mango"
+    },
+    {
+      "name_cn": "菲律宾蛤仔",
+      "name_en": "Manila clam"
+    },
+    {
+      "name_cn": "地中海鲈鱼",
+      "name_en": "Mediterranean sea bass"
+    },
+    {
+      "name_cn": "明斯特奶酪",
+      "name_en": "Munster cheese"
+    },
+    {
+      "name_cn": "菜豆",
+      "name_en": "Kidney beans"
+    },
+    {
+      "name_cn": "油桃",
+      "name_en": "Nectarine"
+    },
+    {
+      "name_cn": "橄榄油（特级初榨橄榄油）",
+      "name_en": "Olive oil (extra virgin)"
+    },
+    {
+      "name_cn": "洋葱",
+      "name_en": "Onion"
+    },
+    {
+      "name_cn": "乌龙茶",
+      "name_en": "Oolong tea"
+    },
+    {
+      "name_cn": "牛至",
+      "name_en": "Oregano"
+    },
+    {
+      "name_cn": "太平洋牡蛎",
+      "name_en": "Pacific oyster"
+    },
+    {
+      "name_cn": "桃",
+      "name_en": "Peach"
+    },
+    {
+      "name_cn": "碧根果",
+      "name_en": "Pecan"
+    },
+    {
+      "name_cn": "薄荷",
+      "name_en": "Mint"
+    },
+    {
+      "name_cn": "松子",
+      "name_en": "Pine nuts"
+    },
+    {
+      "name_cn": "粉红葡萄柚",
+      "name_en": "Pink grapefruit"
+    },
+    {
+      "name_cn": "开心果",
+      "name_en": "Pistachio"
+    },
+    {
+      "name_cn": "李子",
+      "name_en": "Plum"
+    },
+    {
+      "name_cn": "石榴",
+      "name_en": "Pomegranate"
+    },
+    {
+      "name_cn": "鲳鲹鱼",
+      "name_en": "Pompano"
+    },
+    {
+      "name_cn": "帕尔马火腿",
+      "name_en": "Prosciutto di Parma"
+    },
+    {
+      "name_cn": "南瓜子",
+      "name_en": "Pumpkin seeds"
+    },
+    {
+      "name_cn": "绿叶菊苣",
+      "name_en": "Green chicory"
+    },
+    {
+      "name_cn": "红菊苣",
+      "name_en": "Radicchio"
+    },
+    {
+      "name_cn": "虹鳟鱼",
+      "name_en": "Rainbow trout"
+    },
+    {
+      "name_cn": "覆盆子",
+      "name_en": "Raspberry"
+    },
+    {
+      "name_cn": "红黑皮番茄",
+      "name_en": "Dark red tomato"
+    },
+    {
+      "name_cn": "红鱼",
+      "name_en": "Redfish"
+    },
+    {
+      "name_cn": "红叶莴苣",
+      "name_en": "Red leaf lettuce"
+    },
+    {
+      "name_cn": "红鲻鱼",
+      "name_en": "Red mullet"
+    },
+    {
+      "name_cn": "红葡萄酒（赤霞珠、品丽珠、味而多）",
+      "name_en": "Red wine"
+    },
+    {
+      "name_cn": "罗马花椰菜",
+      "name_en": "Romanesco"
+    },
+    {
+      "name_cn": "迷迭香",
+      "name_en": "Rosemary"
+    },
+    {
+      "name_cn": "芜菁甘蓝",
+      "name_en": "Rutabaga"
+    },
+    {
+      "name_cn": "三文鱼",
+      "name_en": "Salmon"
+    },
+    {
+      "name_cn": "圣马扎诺番茄",
+      "name_en": "San Marzano tomato"
+    },
+    {
+      "name_cn": "沙丁鱼",
+      "name_en": "Sardine"
+    },
+    {
+      "name_cn": "德国酸菜",
+      "name_en": "Sauerkraut"
+    },
+    {
+      "name_cn": "海鲷",
+      "name_en": "Sea bream"
+    },
+    {
+      "name_cn": "海参",
+      "name_en": "Sea cucumber"
+    },
+    {
+      "name_cn": "煎茶",
+      "name_en": "Sencha tea"
+    },
+    {
+      "name_cn": "芝麻",
+      "name_en": "Sesame"
+    },
+    {
+      "name_cn": "刺龙虾",
+      "name_en": "Spiny lobster"
+    },
+    {
+      "name_cn": "西葫芦花",
+      "name_en": "Zucchini flower"
+    },
+    {
+      "name_cn": "墨鱼汁",
+      "name_en": "Squid ink"
+    },
+    {
+      "name_cn": "斯蒂尔顿奶酪",
+      "name_en": "Stilton cheese"
+    },
+    {
+      "name_cn": "草莓",
+      "name_en": "Strawberry"
+    },
+    {
+      "name_cn": "无核葡萄干",
+      "name_en": "Raisins"
+    },
+    {
+      "name_cn": "葵花子",
+      "name_en": "Sunflower seeds"
+    },
+    {
+      "name_cn": "剑鱼",
+      "name_en": "Swordfish"
+    },
+    {
+      "name_cn": "橘红色番茄",
+      "name_en": "Orange tomato"
+    },
+    {
+      "name_cn": "特雷维索菊苣",
+      "name_en": "Treviso radicchio"
+    },
+    {
+      "name_cn": "铁观音绿茶",
+      "name_en": "Tieguanyin tea"
+    },
+    {
+      "name_cn": "金枪鱼",
+      "name_en": "Tuna"
+    },
+    {
+      "name_cn": "姜黄",
+      "name_en": "Turmeric"
+    },
+    {
+      "name_cn": "芜菁",
+      "name_en": "Turnip"
+    },
+    {
+      "name_cn": "核桃",
+      "name_en": "Walnut"
+    },
+    {
+      "name_cn": "西瓜",
+      "name_en": "Watermelon"
+    },
+    {
+      "name_cn": "黄尾鱼",
+      "name_en": "Yellowtail"
+    },
+    {
+      "name_cn": "芦笋",
+      "name_en": "Asparagus"
+    },
+    {
+      "name_cn": "苦瓜",
+      "name_en": "Bitter melon"
+    },
+    {
+      "name_cn": "黑果腺肋花楸",
+      "name_en": "Aronia berry"
+    },
+    {
+      "name_cn": "芹菜",
+      "name_en": "Celery"
+    },
+    {
+      "name_cn": "中国芹菜",
+      "name_en": "Chinese celery"
+    },
+    {
+      "name_cn": "芥蓝",
+      "name_en": "Chinese broccoli"
+    },
+    {
+      "name_cn": "康科德葡萄汁",
+      "name_en": "Concord grape juice"
+    },
+    {
+      "name_cn": "枸杞",
+      "name_en": "Goji berry"
+    },
+    {
+      "name_cn": "葡萄",
+      "name_en": "Grapes"
+    },
+    {
+      "name_cn": "四季豆",
+      "name_en": "Green beans"
+    },
+    {
+      "name_cn": "芥菜",
+      "name_en": "Mustard greens"
+    },
+    {
+      "name_cn": "桃子",
+      "name_en": "Peach"
+    },
+    {
+      "name_cn": "花生",
+      "name_en": "Peanut"
+    },
+    {
+      "name_cn": "柿子",
+      "name_en": "Persimmon"
+    },
+    {
+      "name_cn": "紫土豆",
+      "name_en": "Purple potato"
+    },
+    {
+      "name_cn": "蛏子",
+      "name_en": "Razor clam"
+    },
+    {
+      "name_cn": "米糠",
+      "name_en": "Rice bran"
+    },
+    {
+      "name_cn": "藏红花",
+      "name_en": "Saffron"
+    },
+    {
+      "name_cn": "海鲈",
+      "name_en": "Sea bass"
+    },
+    {
+      "name_cn": "菠菜",
+      "name_en": "Spinach"
+    },
+    {
+      "name_cn": "牛皮菜",
+      "name_en": "Swiss chard"
+    },
+    {
+      "name_cn": "百里香",
+      "name_en": "Thyme"
+    },
+    {
+      "name_cn": "松露",
+      "name_en": "Truffle"
+    },
+    {
+      "name_cn": "山葵",
+      "name_en": "Wasabi"
+    },
+    {
+      "name_cn": "西洋菜",
+      "name_en": "Watercress"
+    },
+    {
+      "name_cn": "全谷物",
+      "name_en": "Whole grains"
+    },
+    {
+      "name_cn": "鸡油菌",
+      "name_en": "Chanterelle mushroom"
+    },
+    {
+      "name_cn": "鹰嘴豆",
+      "name_en": "Chickpea"
+    },
+    {
+      "name_cn": "蔓越莓汁",
+      "name_en": "Cranberry juice"
+    },
+    {
+      "name_cn": "金针菇",
+      "name_en": "Enoki mushroom"
+    },
+    {
+      "name_cn": "小扁豆",
+      "name_en": "Lentils"
+    },
+    {
+      "name_cn": "猴头菇",
+      "name_en": "Lion's mane mushroom"
+    },
+    {
+      "name_cn": "舞茸",
+      "name_en": "Maitake mushroom"
+    },
+    {
+      "name_cn": "羊肚菌",
+      "name_en": "Morel mushroom"
+    },
+    {
+      "name_cn": "平菇",
+      "name_en": "Oyster mushroom"
+    },
+    {
+      "name_cn": "中国泡菜",
+      "name_en": "Chinese pickles"
+    },
+    {
+      "name_cn": "帕尔马干酪",
+      "name_en": "Parmesan cheese"
+    },
+    {
+      "name_cn": "豌豆",
+      "name_en": "Peas"
+    },
+    {
+      "name_cn": "石榴汁",
+      "name_en": "Pomegranate juice"
+    },
+    {
+      "name_cn": "牛肝菌",
+      "name_en": "Porcini mushroom"
+    },
+    {
+      "name_cn": "裸麦粗面包",
+      "name_en": "Pumpernickel bread"
+    },
+    {
+      "name_cn": "香菇",
+      "name_en": "Shiitake mushroom"
+    },
+    {
+      "name_cn": "酸面包",
+      "name_en": "Sourdough bread"
+    },
+    {
+      "name_cn": "番茄",
+      "name_en": "Tomato"
+    },
+    {
+      "name_cn": "白蘑菇",
+      "name_en": "White button mushroom"
+    },
+    {
+      "name_cn": "酸奶",
+      "name_en": "Yogurt"
+    },
+    {
+      "name_cn": "针叶樱桃",
+      "name_en": "Acerola cherry"
+    },
+    {
+      "name_cn": "杏仁酱",
+      "name_en": "Almond butter"
+    },
+    {
+      "name_cn": "罗勒",
+      "name_en": "Basil"
+    },
+    {
+      "name_cn": "巴西坚果",
+      "name_en": "Brazil nut"
+    },
+    {
+      "name_cn": "西蓝花苗",
+      "name_en": "Broccoli sprouts"
+    },
+    {
+      "name_cn": "卡姆果",
+      "name_en": "Camu camu"
+    },
+    {
+      "name_cn": "腰果酱",
+      "name_en": "Cashew butter"
+    },
+    {
+      "name_cn": "葡萄柚",
+      "name_en": "Grapefruit"
+    },
+    {
+      "name_cn": "榛子",
+      "name_en": "Hazelnut"
+    },
+    {
+      "name_cn": "马郁兰",
+      "name_en": "Marjoram"
+    },
+    {
+      "name_cn": "混合浆果汁",
+      "name_en": "Mixed berry juice"
+    },
+    {
+      "name_cn": "橙汁",
+      "name_en": "Orange juice"
+    },
+    {
+      "name_cn": "橙子",
+      "name_en": "Orange"
+    },
+    {
+      "name_cn": "蚝油",
+      "name_en": "Oyster sauce"
+    },
+    {
+      "name_cn": "番木瓜",
+      "name_en": "Papaya"
+    },
+    {
+      "name_cn": "花生酱",
+      "name_en": "Peanut butter"
+    },
+    {
+      "name_cn": "鼠尾草",
+      "name_en": "Sage"
+    },
+    {
+      "name_cn": "西葫芦籽",
+      "name_en": "Zucchini seeds"
+    },
+    {
+      "name_cn": "芝麻酱",
+      "name_en": "Tahini"
+    },
+    {
+      "name_cn": "陈年大蒜",
+      "name_en": "Aged garlic"
+    },
+    {
+      "name_cn": "黑莓干",
+      "name_en": "Dried blackberry"
+    }
+  ]
+}

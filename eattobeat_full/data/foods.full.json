@@ -1,0 +1,5821 @@
+{
+ "_meta": {
+  "title": "《吃出自愈力》循证食物数据库",
+  "source": "威廉·李《吃出自愈力》(William W. Li, Eat to Beat Disease)",
+  "version": "0.3.0-dosage",
+  "note": "why/evidence/cautions 为原书正文摘录或按品类归纳；dosage 仅收录正文中明确可信者，完整《食物剂量表》见随附 OCR 与图片，需人工核对。",
+  "systems": {
+   "angiogenesis": "血管生成(anti=抗/pro=促)",
+   "regeneration": "再生",
+   "microbiome": "微生物组",
+   "dna": "DNA保护",
+   "immunity": "免疫"
+  },
+  "coverage_legend": {
+   "prose": "正文有独立论述",
+   "category": "按品类归纳",
+   "list-only": "仅见于食物清单"
+  }
+ },
+ "general_cautions": [
+  "多数证据来自流行病学研究，能显示关联但不能证明因果。",
+  "许多临床研究规模较小（数十人），说服力不如大型药物试验，但数据仍有价值。",
+  "个体差异大：每个人的微生物组、基因与代谢不同，对同一食物反应未必相同。",
+  "若正在与疾病做斗争，改变饮食前务必咨询医生——食物可能与血液稀释剂、化疗药、抗生素等相互作用。",
+  "没有任何单一食物是灵丹妙药；人体是多系统协同的整体，应多样化饮食、整体看待。"
+ ],
+ "foods": [
+  {
+   "name_cn": "杏仁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 杏仁、燕麦片、香蕉和豆腐中含有镁，牡蛎、螃蟹和龙虾中含有锌，这些矿物质都是维持DNA修复机制所必需的。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "凤尾鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "苹果皮",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有熊果酸的食物熊果酸是一种强大的生物活性物质，属于三萜类化合物，存在于人参、迷迭香、薄荷和包括苹果皮在内的果皮中。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "苹果（澳洲青苹、蛇果、斑皮苹果）",
+   "aliases": [
+    "澳洲青苹",
+    "蛇果",
+    "斑皮苹果"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "苹果中含有许多抗血管生成的多酚，包括咖啡酸和阿魏酸。 在多酚——增强防御能力——含量最高的品种中，排名前三的是：史密斯奶奶（澳洲青苹）、红元帅（蛇果）和斑皮苹果（小皇后）。 浑浊的苹果汁对健康更有益，因为它能保留更多的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "从苹果中得出的研究结果令人印象深刻。"
+    },
+    {
+     "finding": "研究发现，每天吃1~2个苹果可以降低10%的膀胱癌、20%的结肠癌和18%的肺癌风险。"
+    },
+    {
+     "finding": "梅奥诊所对35159人进行的一项研究表明，每月喝两份苹果醋或苹果汁可以使患非霍奇金淋巴瘤的风险降低35%。"
+    }
+   ],
+   "dosage": "每天1~2个（膀胱癌）；每天1~2个（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1~2个",
+     "disease": "膀胱癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天1~2个",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "杏",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 富含绿原酸的食物包括咖啡、胡萝卜，以及杏和李子等核果。 桃子、杏和杧果等核果含有绿原酸，这种生物活性物质也能促进阿克曼氏菌的生长。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": "每天2个（食管癌）；每天2个（头颈癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2个",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2个",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "北极红点鲑",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "芝麻菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "竹笋",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含绿原酸的食物绿原酸是另一种强大的生物活性物质，大量存在于咖啡中，也存在于红茶、蓝莓、桃子、新鲜李子和李子干、茄子，甚至竹笋中。 竹笋许多人知道竹子是熊猫的食物，但是在亚洲各地，竹笋是一种很受欢迎的素菜，富含膳食纤维和生物活性物质。 在高脂肪饮食的老鼠中，添加竹笋可以使它们的体重增加减少47%，使它们腹部、骨盆和皮下的脂肪发育减少30%~50%。",
+   "evidence": [
+    {
+     "finding": "中国科学院的一项研究探索了吃竹笋对肠道微生物组和肥胖的影响。"
+    },
+    {
+     "finding": "当研究人员观察微生物组时，吃竹笋的老鼠肠道内的细菌多样性增加了45%。"
+    }
+   ],
+   "dosage": "每天1/3杯（代谢综合征/肥胖）",
+   "cautions": [
+    "尽管这些是在老鼠身上发现的，但是阿克曼氏菌对于接受免疫治疗的癌症患者的治疗反应至关重要（特别是检查点抑制剂，如阿特珠单抗、阿维鲁单抗、德瓦鲁单抗、纳武单抗和帕博利珠单抗），因此如果你属于这种情况，避免食用竹笋或许是明智的做法。",
+    "61不要到丛林里去找生竹笋来吃。"
+   ],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1/3杯",
+     "disease": "代谢综合征/肥胖",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "大麦",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "大麦中的生物活性物质是β-D-葡聚糖，它能激活血管生成，在缺氧的器官中生成新的血管。 71他们研制了一种富含大麦β-D-葡聚糖的意大利面，并喂给老鼠吃。 与不吃大麦β-D-葡聚糖的老鼠相比，吃大麦β-D-葡聚糖的老鼠心脏病发作后的存活率提高了一倍。",
+   "evidence": [
+    {
+     "finding": "70意大利比萨市圣安娜高等学校生命科学学院的研究人员研究了大麦对长在培养基中的人类血管细胞的影响，以及大麦对心脏病发作的老鼠心脏的影响。"
+    },
+    {
+     "finding": "研究人员还发现，在老鼠的饮用水中添加大麦β-D-葡聚糖同样可以保护心脏免受损害。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "啤酒",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "啤酒啤酒花含有黄腐醇，这是一种抗血管生成的生物活性物质。 37啤酒啤酒经酵母发酵酿制而成，啤酒生产过程中使用的啤酒花含有生物活性多酚，如黄腐醇，这些多酚最终进入了啤酒。 这些生物活性物质可以解释适度饮用啤酒（每天1~2杯）可使心血管疾病引起的死亡风险降低25%。",
+   "evidence": [
+    {
+     "finding": "研究人员对饮用啤酒与肾癌（也称肾细胞癌）之间的关系进行了分析。"
+    },
+    {
+     "finding": "研究发现，每周喝大约5杯啤酒可以明显降低33%患肾癌的风险。"
+    },
+    {
+     "finding": "58北卡罗来纳州对2044人进行的结肠癌研究发现，适量饮用啤酒（每天略少于1杯）可以降低24%患结肠癌的风险。"
+    },
+    {
+     "finding": "意大利坎波巴索的圣玛丽亚天主教大学的马里奥·内格里药理研究所对10个国家的14项研究进行了分析，发现每天喝一杯啤酒可以降低21%患冠心病的风险。"
+    },
+    {
+     "finding": "60德国的一项研究显示，啤酒对预防痴呆有好处。"
+    }
+   ],
+   "dosage": "每天1杯（结直肠癌）；每天1杯（冠心病）；每周5杯（肾癌）；每天1~2杯（痴呆）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1杯",
+     "disease": "结直肠癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天1杯",
+     "disease": "冠心病",
+     "estimated": false
+    },
+    {
+     "dose": "每周5杯",
+     "disease": "肾癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天1~2杯",
+     "disease": "痴呆",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "比利时菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "大眼金枪鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "黑鲈鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "黑豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "当科学家对吃豆子的老鼠的肠道进行实际检测时，他们发现吃菜豆的老鼠结肠上部分泌保护性黏液的细胞增加了60%，而吃黑豆的老鼠增加了120%。",
+   "evidence": [
+    {
+     "finding": "安大略省圭尔夫大学和加拿大农业与农业食品部研究了菜豆和黑豆这两种豆类对肠道微生物组的影响。"
+    },
+    {
+     "finding": "这些研究表明黑豆和菜豆都有助于肠道健康。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "黑李子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "黑覆盆子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "31覆盆子的一种特殊的变种是黑覆盆子，颜色之深反映了它生物活性的高浓度。 24黑覆盆子黑覆盆子的深色和酸味表明，它含有许多有效的生物活性物质，如鞣花酸、鞣花单宁、花青素和槲皮素。 25黑覆盆子中的鞣花酸能激活干细胞。",
+   "evidence": [
+    {
+     "finding": "用黑覆盆子对癌前病变[1]巴雷特食管患者进行了临床试验，以观察其效果。"
+    },
+    {
+     "finding": "研究结果表明，黑覆盆子能降低病变的侵袭性，减少预示癌症发展的细胞变化。"
+    },
+    {
+     "finding": "然后研究人员每天给患者服用黑覆盆子粉或安慰剂，总共服用12周。"
+    },
+    {
+     "finding": "研究人员测量食用黑覆盆子粉的人的血管硬度时发现这些人的血管硬度在12周内有所下降，这反映了他们的血管更健康，得到了更多的循环干细胞带来的益处。"
+    }
+   ],
+   "dosage": "每天2杯（巴雷特食管）；每天7杯（膀胱癌）；每天4颗（心血管疾病）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2杯",
+     "disease": "巴雷特食管",
+     "estimated": false
+    },
+    {
+     "dose": "每天7杯",
+     "disease": "膀胱癌",
+     "estimated": true
+    },
+    {
+     "dose": "每天4颗",
+     "disease": "心血管疾病",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "红茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含绿原酸的食物绿原酸是另一种强大的生物活性物质，大量存在于咖啡中，也存在于红茶、蓝莓、桃子、新鲜李子和李子干、茄子，甚至竹笋中。 红茶人们曾经认为红茶没有健康益处，因为它经过发酵，比绿茶含有更少的多酚。 每天喝两杯红茶也能改善血管系统的健康状况，这可以从喝红茶的人血管扩张能力的提高看出来。",
+   "evidence": [
+    {
+     "finding": "绿茶中研究最充分的生物活性物质之一是表没食子儿茶素没食子酸酯（EGCG），绿茶中这种物质的含量是红茶的16倍。"
+    },
+    {
+     "finding": "但意大利拉奎拉大学的研究人员已经证明，红茶实际上可以动员干细胞。"
+    },
+    {
+     "finding": "研究人员给他们一杯红茶或安慰剂饮料，让他们连续一周每天喝两次，并且告诉他们不要在茶里加任何牛奶、糖或其他添加剂。"
+    },
+    {
+     "finding": "为了观察红茶是否能保护血液循环免受膳食脂肪的影响，研究人员让受试者食用高脂肪的掼奶油，然后再喝红茶。"
+    },
+    {
+     "finding": "中国宁波大学和温州科技职业学院的科学家进行了一项研究，测试绿茶、乌龙茶和红茶对肠道细菌的影响——这三种茶都有有益效果。"
+    }
+   ],
+   "dosage": "每天2杯（高血压）",
+   "cautions": [
+    "研究人员给他们一杯红茶或安慰剂饮料，让他们连续一周每天喝两次，并且告诉他们不要在茶里加任何牛奶、糖或其他添加剂。"
+   ],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2杯",
+     "disease": "高血压",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "黑莓",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "30季节性浆果，如草莓、覆盆子、黑莓、蓝莓和蔓越莓，可以增强你身体的血管生成防御。 71富含鞣花酸的食物包括栗子、黑莓、核桃和石榴。",
+   "evidence": [
+    {
+     "finding": "德国凯撒斯劳滕大学进行的一项研究招募了18名健康的男性志愿者6，并让他们喝一种混合浆果汁，由红葡萄、黑莓、酸樱桃、黑加仑和花楸果（也称野樱莓）果汁制成。"
+    }
+   ],
+   "dosage": "每天5.5杯（膀胱癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天5.5杯",
+     "disease": "膀胱癌",
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "name_cn": "蓝莓",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "30季节性浆果，如草莓、覆盆子、黑莓、蓝莓和蔓越莓，可以增强你身体的血管生成防御。 32蓝莓是深蓝色的，表明其含有抗血管生成的生物活性物质——飞燕草素。 34正如我稍后将告诉你的，蓝莓具有激活多种健康防御系统的非凡能力。",
+   "evidence": [
+    {
+     "finding": "33对75929名女性的研究表明，每周吃一杯新鲜蓝莓的女性患乳腺癌的风险降低了31%。"
+    },
+    {
+     "finding": "路易斯安那州立大学的研究人员对27名近60岁、患有代谢综合征的人进行了随机、用安慰剂做对照的临床试验，以研究蓝莓的免疫效果。"
+    },
+    {
+     "finding": "北卡罗来纳州的阿巴拉契亚州立大学、蒙大拿大学和田纳西州的范德比尔特大学的研究人员合作进行了一项研究，旨在确定剧烈运动后蓝莓对身体的影响。"
+    },
+    {
+     "finding": "这项研究特别有意思，因为它揭示了这种免疫效果所需的蓝莓量：每天1.7杯蓝莓。"
+    }
+   ],
+   "dosage": "每周1杯（乳腺癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每周1杯",
+     "disease": "乳腺癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "蓝莓干",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "蓝鳍金枪鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "青鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "鲭鱼、三文鱼、沙丁鱼、青鱼和剑鱼都是有益的，可以使患年龄相关性黄斑变性的风险降低32%。 虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。",
+   "evidence": [],
+   "dosage": "每周1+份（年龄相关性黄斑变性）；每天3.5盎司（结直肠癌）",
+   "cautions": [
+    "虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。"
+   ],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每周1+份",
+     "disease": "年龄相关性黄斑变性",
+     "estimated": false
+    },
+    {
+     "dose": "每天3.5盎司",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "小白菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "西蓝花、小白菜、羽衣甘蓝和卷心菜都含有生物活性物质萝卜硫素。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "腌鲻鱼卵",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "美食爱好者们欢呼吧（我支持你）：像腌鲻鱼卵（俗称乌鱼子）、墨鱼汁和海参这样的美食都具有强大的抗血管生成活性。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "西蓝花",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "抗血管生成的蔬菜西蓝花是十字花科蔬菜，属于芸薹属植物。 西蓝花原产于意大利，含有强效的抗血管生成活性物质，如芸薹宁和萝卜硫素。 西蓝花的确，吃西蓝花对你有益处，其中一个就是保护你的DNA。",
+   "evidence": [
+    {
+     "finding": "芝加哥大学、明尼苏达大学、哈佛大学和美国国立卫生研究院的研究表明，吃西蓝花能将患非霍奇金淋巴瘤的风险降低40%，肺癌风险降低28%，乳腺癌风险降低17%，卵巢癌风险降低33%，食管癌风险降低31%，前列腺癌风险降低59%，黑色素瘤风险降低28%。"
+    },
+    {
+     "finding": "英国诺里奇食品研究所的研究人员对10名30多岁的健康成年人进行了一项芸薹属蔬菜（西蓝花、花椰菜）的临床研究，在两周内检测了他们体内微生物组的变化。"
+    },
+    {
+     "finding": "57研究对象要么每天吃一杯芸薹属食物（西蓝花、花椰菜、西蓝花红薯汤），要么吃只含有10%（1/10杯）芸薹属蔬菜的饮食。"
+    },
+    {
+     "finding": "因此，吸烟者是一个完美的研究群体，以确定西蓝花是否能提供任何保护。"
+    },
+    {
+     "finding": "研究人员将西蓝花（马拉松品种）蒸15分钟，然后每天给受试者吃1.3杯蒸熟的西蓝花，持续10天。"
+    }
+   ],
+   "dosage": "每周1~2杯（乳腺癌）；每周1~2杯（食管癌）；每天2杯（系统性红斑狼疮）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每周1~2杯",
+     "disease": "乳腺癌",
+     "estimated": false
+    },
+    {
+     "dose": "每周1~2杯",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2杯",
+     "disease": "系统性红斑狼疮",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "球花甘蓝",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "十字花科蔬菜，含萝卜硫素等异硫氰酸盐，支持DNA保护与免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "卷心菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "19细菌在对卷心菜丝进行发酵时也会释放出新的生物活性化合物。 西蓝花、小白菜、羽衣甘蓝和卷心菜都含有生物活性物质萝卜硫素。",
+   "evidence": [
+    {
+     "finding": "值得注意的是，芬兰自然资源研究所的食品科学家发现，德国酸菜中异硫氰酸酯的含量实际上比生卷心菜中的要高。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "卡芒贝尔奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "属发酵奶酪，含益生菌与维生素K2等成分，可滋养肠道微生物组。",
+   "evidence": [
+    {
+     "finding": "法国国家农业研究院的一项临床研究显示，吃卡芒贝尔奶酪的人体内一种名为屎肠球菌的肠道细菌的数量有所增加。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "刺山柑",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "胡萝卜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "番茄绝不是有毒的水果，它含有有用的生物活性物质，尤其是多种类胡萝卜素，如番茄红素、芦丁和β-隐藻黄素。 许多抗血管生成（至于再生以及DNA保护，我们稍后会讨论）的生物活性物质存在于核果中，包括类胡萝卜素、山柰酚、花青素、槲皮素和绿原酸。 富含玉米黄质的食物玉米黄质是一种生物活性物质，属于类胡萝卜素。",
+   "evidence": [
+    {
+     "finding": "英国卡德拉姆生命科学研究所的研究人员想要研究吃胡萝卜对DNA的保护作用。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "腰果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": "每天26颗（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天26颗",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "花椰菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、微生物组、DNA保护、免疫。",
+   "evidence": [
+    {
+     "finding": "英国诺里奇食品研究所的研究人员对10名30多岁的健康成年人进行了一项芸薹属蔬菜（西蓝花、花椰菜）的临床研究，在两周内检测了他们体内微生物组的变化。"
+    },
+    {
+     "finding": "57研究对象要么每天吃一杯芸薹属食物（西蓝花、花椰菜、西蓝花红薯汤），要么吃只含有10%（1/10杯）芸薹属蔬菜的饮食。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "鱼子酱（鲟鱼）",
+   "aliases": [
+    "鲟鱼"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "洋甘菊茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、微生物组、DNA保护、免疫。",
+   "evidence": [
+    {
+     "finding": "葡萄牙布拉加的米尼奥大学的研究人员发现，洋甘菊茶可以通过干扰激活血管细胞开始生长血管所需的信号，来抑制血管生成。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "樱桃",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。 80樱桃含有花青素，能促进结肠中阿克曼氏菌的生长。",
+   "evidence": [
+    {
+     "finding": "密歇根州立大学的科学家将冷冻干燥的樱桃喂给本来就有结肠肿瘤的实验鼠，结果发现，把樱桃和食物混在一起吃可以减少74%的肿瘤。"
+    },
+    {
+     "finding": "德国凯撒斯劳滕大学进行的一项研究招募了18名健康的男性志愿者6，并让他们喝一种混合浆果汁，由红葡萄、黑莓、酸樱桃、黑加仑和花楸果（也称野樱莓）果汁制成。"
+    }
+   ],
+   "dosage": "每天2颗（食管癌）；每天2颗（头颈癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2颗",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2颗",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "樱桃干",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "圣女果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、DNA保护、免疫。",
+   "evidence": [
+    {
+     "finding": "哪些品种具有最强的抗血管生成活性呢？一项对119种不同种类的番茄展开的研究表明，圣女果的番茄红素含量比其他番茄高24%。"
+    }
+   ],
+   "dosage": "每天8杯鲜果（系统性红斑狼疮）",
+   "cautions": [],
+   "_coverage": "list-only",
+   "dosages": [
+    {
+     "dose": "每天8杯鲜果",
+     "disease": "系统性红斑狼疮",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "栗子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "帕尔马猪是按照传统方式饲养的，幼年时被喂以帕尔马干酪的乳清，因而肉质有坚果的味道；最后一个时期吃的是富含ω-3多不饱和脂肪酸的栗子。 71富含鞣花酸的食物包括栗子、黑莓、核桃和石榴。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": "每天1.7盎司（膀胱癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1.7盎司",
+     "disease": "膀胱癌",
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "name_cn": "奇亚籽",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "亚麻籽、葵花子、芝麻、南瓜子和奇亚籽等种子都是营养丰富的零食，含有一种叫作木脂素的生物活性物质。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "鸡肉（深色肉）",
+   "aliases": [
+    "深色肉"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "深色鸡肉含有维生素K2，即甲基萘醌——一种天然的脂溶性维生素。 大家可以回想一下第六章的内容，维生素K2是一种抗血管生成的生物活性物质，存在于深色鸡肉和奶酪中。 我们现在知道，用鸡肉和骨头做成的汤确实含有天然的生物活性物质，在实验室里，这种物质可以改变我们免疫系统的炎症反应。",
+   "evidence": [
+    {
+     "finding": "51研究人员研究了这组人中的840名白人、非裔美国人和西班牙裔人，让他们记录自己在过去一年中对12个不同类别的食物的日常摄入量和频率：全谷物、细粮、水果、蔬菜、非煎炸海鲜、坚果和种子、乳制品、红肉、加工肉类（包括火腿、热狗、午餐肉、香肠、内脏和蹄髈）、油炸食品（包括土豆、鱼和鸡肉）、含糖汽水和咖啡。"
+    }
+   ],
+   "dosage": "每天约1只鸡小腿/鸡大腿（100克）（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天约1只鸡小腿/鸡大腿（100克）",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "辣椒",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。 辣椒辣椒属于辣椒属，与辣椒素这种携带热量的强大的生物活性物质同名。 辣椒明亮的红色、黄色和绿色也会提醒你去注意玉米黄质、叶黄素和β-胡萝卜素等生物活性物质的存在，这些物质都有自己的生物活性。",
+   "evidence": [
+    {
+     "finding": "27康涅狄格大学的科学家研究了辣椒素对肿瘤免疫反应的影响。"
+    },
+    {
+     "finding": "科学家研究了辣椒素对患有结肠癌的老鼠的免疫系统的影响，而且肿瘤还在生长中。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "肉桂",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "迷迭香、牛至、姜黄、甘草和肉桂都有抗血管生成作用。 这种紫色的葡萄汁含有能够影响T细胞的生物活性物质，如花青素、原花青素和羟基肉桂酸。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "苹果浊汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "未澄清苹果汁，保留苹果皮多酚（如原花青素），支持多个防御系统。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "鸟蛤",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "咖啡",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "苹果中含有许多抗血管生成的多酚，包括咖啡酸和阿魏酸。 洋甘菊含有芹菜素、咖啡酸、绿原酸等具有抗血管生成活性的生物活性物质。 随着茶叶在这个季节逐渐成熟，茶叶中生物活性物质的含量，包括咖啡因，都会增加。",
+   "evidence": [
+    {
+     "finding": "欧洲癌症与营养前瞻性调查对521330名男性和女性进行了一项大规模研究，结果显示，饮用含咖啡因和不含咖啡因的咖啡都能降低死亡率，具体来说，男性的死亡率会降低12%，女性的死亡率会降低7%。"
+    },
+    {
+     "finding": "在实验室研究中，咖啡因实际上缩短了端粒。"
+    },
+    {
+     "finding": "在美国的一项名为国家健康与营养调查（NHANES）的研究中，研究人员记录了5826名成年人的咖啡和咖啡因摄入量，并表明多喝咖啡与端粒变长有关。"
+    },
+    {
+     "finding": "37研究对象每天喝一杯咖啡，他们的端粒就会延长33.8个碱基对。"
+    },
+    {
+     "finding": "）第三项大型研究——护士健康研究支持咖啡有益这一发现。"
+    }
+   ],
+   "dosage": "每天2杯以上（心肌梗死）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2杯以上",
+     "disease": "心肌梗死",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "蔓越莓",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "30季节性浆果，如草莓、覆盆子、黑莓、蓝莓和蔓越莓，可以增强你身体的血管生成防御。 许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。 含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。",
+   "evidence": [
+    {
+     "finding": "韩国首尔国立大学的科学家发现，红葡萄酒、葡萄、花生、开心果、黑巧克力和蔓越莓中所含的生物活性物质白藜芦醇可以对60%的乳腺癌干细胞的生长产生干扰作用。"
+    },
+    {
+     "finding": "在一项对老鼠进行的研究中，拉瓦尔大学和魁北克大学蒙特利尔分校的科学家测试了蔓越莓提取物的效果，提取物的量相当于人类每天喝一杯蔓越莓汁。"
+    },
+    {
+     "finding": "位于盖恩斯维尔的佛罗里达大学的研究人员设计了一项研究来研究蔓越莓汁如何影响免疫系统。"
+    },
+    {
+     "finding": "22位于盖恩斯维尔的佛罗里达大学研究蔓越莓汁作用的那组研究人员还对康科德葡萄汁及其对免疫系统的影响进行了随机、以安慰剂做对照的临床研究。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "蔓越莓干",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "黑巧克力",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "黑巧克力用来制作巧克力的可可除了具有抗血管生成和刺激干细胞的作用，还对肠道微生物组有积极的影响。",
+   "evidence": [
+    {
+     "finding": "韩国首尔国立大学的科学家发现，红葡萄酒、葡萄、花生、开心果、黑巧克力和蔓越莓中所含的生物活性物质白藜芦醇可以对60%的乳腺癌干细胞的生长产生干扰作用。"
+    },
+    {
+     "finding": "然后，研究人员让参与者连续两周每天吃40克（相当于一根中等大小的巧克力棒）市面上有售的黑巧克力（浓黑巧克力，浓度为74%），然后再次检测了他们血液和尿液中的压力标志物。"
+    },
+    {
+     "finding": "当高焦虑受试者连续两周吃黑巧克力时，研究人员发现，他们尿液中的压力标志物皮质醇和肾上腺素的水平有所下降，另外两种标志物——被称作对甲酚和马尿酸盐的肠道细菌代谢物——也在减少。"
+    },
+    {
+     "finding": "64这项研究表明，对压力过大的人来说，只需吃两周的黑巧克力就能影响肠道细菌，降低体内压力标志物的水平。"
+    }
+   ],
+   "dosage": "每天375毫克黄酮类化合物（1包可维诺）（冠心病）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天375毫克黄酮类化合物（1包可维诺）",
+     "disease": "冠心病",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "东方牡蛎",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "埃丹奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "属发酵奶酪，含益生菌与维生素K2等成分，可滋养肠道微生物组。",
+   "evidence": [],
+   "dosage": "每天2片（结直肠癌）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天2片",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "茄子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含绿原酸的食物绿原酸是另一种强大的生物活性物质，大量存在于咖啡中，也存在于红茶、蓝莓、桃子、新鲜李子和李子干、茄子，甚至竹笋中。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "埃门塔尔奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "属发酵奶酪，含益生菌与维生素K2等成分，可滋养肠道微生物组。",
+   "evidence": [
+    {
+     "finding": "马斯特里赫特大学进行的一项研究分析了奶酪中维生素K2的含量，并报告了其发现：明斯特、豪达、卡芒贝尔、埃丹、斯蒂尔顿和埃门塔尔奶酪中，维生素K2的含量最高。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "阔叶菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "蕨菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "鱼卵（三文鱼）",
+   "aliases": [
+    "三文鱼"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "美食爱好者们欢呼吧（我支持你）：像腌鲻鱼卵（俗称乌鱼子）、墨鱼汁和海参这样的美食都具有强大的抗血管生成活性。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "亚麻籽",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "亚麻籽、葵花子、芝麻、南瓜子和奇亚籽等种子都是营养丰富的零食，含有一种叫作木脂素的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "卷叶菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "人参",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有熊果酸的食物熊果酸是一种强大的生物活性物质，属于三萜类化合物，存在于人参、迷迭香、薄荷和包括苹果皮在内的果皮中。",
+   "evidence": [
+    {
+     "finding": "57美国国家癌症研究所进行的一项大型研究是“前列腺癌、肺癌、结直肠癌和卵巢癌筛查试验”，共有107998人参与。"
+    },
+    {
+     "finding": "他们对5582名年龄在20岁至84岁之间的男性和女性进行了调查，这些人参加了由美国国家健康统计中心牵头的国家健康与营养调查项目，被询问坚果和种子的食用量与频率。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "豪达奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "大家可以回顾一下第六章的内容，豪达奶酪含有具有抗血管生成活性的维生素K2（甲基萘醌），还有由20多种微生物构成的微生物组，包括植物乳杆菌和干酪乳杆菌，它们的数量随着奶酪的陈化而变化。",
+   "evidence": [
+    {
+     "finding": "由牛奶制成的豪达奶酪是另一种因其具有的益生菌特性而被研究的奶酪。"
+    },
+    {
+     "finding": "比利时的根特大学和比利时农业与渔业研究所的研究表明，与经过巴氏杀菌的奶酪相比，用生牛奶制成的豪达奶酪含有更多的细菌种类，这是一种有益的特性。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "鲻鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "美食爱好者们欢呼吧（我支持你）：像腌鲻鱼卵（俗称乌鱼子）、墨鱼汁和海参这样的美食都具有强大的抗血管生成活性。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "绿茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "当然，大多数人通常认为绿茶对健康有益。 在实验室里，科学家发现绿茶及其儿茶素能刺激大脑、肌肉、骨骼和神经的再生，并能促进伤口愈合。 红茶人们曾经认为红茶没有健康益处，因为它经过发酵，比绿茶含有更少的多酚。",
+   "evidence": [
+    {
+     "finding": "绿茶中研究最充分的生物活性物质之一是表没食子儿茶素没食子酸酯（EGCG），绿茶中这种物质的含量是红茶的16倍。"
+    },
+    {
+     "finding": "绿茶绿茶有许多经过充分研究的健康益处，其中之一就是激活再生系统。"
+    },
+    {
+     "finding": "40韩国全南国立大学医院和日本名古屋大学医学研究生院的研究人员研究了饮用绿茶对吸烟者干细胞的影响。"
+    },
+    {
+     "finding": "在研究期间，绿茶还改善了吸烟者血管的健康，他们的血管扩张反应提高了29%。"
+    },
+    {
+     "finding": "中国南京医科大学和中国中山大学肿瘤防治中心的科学家在实验室中研究了绿茶多酚——表没食子儿茶素没食子酸酯的作用，发现它能使结肠癌干细胞的数量减少50%。"
+    }
+   ],
+   "dosage": "每天2~3杯（结直肠癌）；每天4杯（心血管疾病）；每天4~5杯（系统性红斑狼疮）；每天4~5杯（多发性硬化）；每天4~5杯（类风湿关节炎）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2~3杯",
+     "disease": "结直肠癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天4杯",
+     "disease": "心血管疾病",
+     "estimated": false
+    },
+    {
+     "dose": "每天4~5杯",
+     "disease": "系统性红斑狼疮",
+     "estimated": false
+    },
+    {
+     "dose": "每天4~5杯",
+     "disease": "多发性硬化",
+     "estimated": false
+    },
+    {
+     "dose": "每天4~5杯",
+     "disease": "类风湿关节炎",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "番石榴",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含番茄红素的食物：番茄、西瓜、番石榴、粉红葡萄柚你下次去海滩的时候，可以考虑在出发前喝一小杯番茄、西瓜、粉红葡萄柚或番石榴汁。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "鳕鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "大比目鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "伊比利亚橡果火腿",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "亚尔斯贝格奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "亚尔斯贝格奶酪中也含有大量某种形式的维生素K2。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "茉莉花茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "最引人注目的发现在于，当我们跨越文化，将煎茶（日本）与茉莉花茶（中国）混合在一起时，形成的混合茶对血管生长产生了协同作用，其抗血管生成的效力比单独一种高出一倍多。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "海鲂",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "羽衣甘蓝",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "24羽衣甘蓝可能是世界上最被高估的健康蔬菜，但它在促进健康方面的声誉的确实至名归。 羽衣甘蓝至少含有6种抗血管生成的生物活性物质：芸薹宁、吲哚-3-甲醇、槲皮素、叶黄素、萝卜硫素和山柰酚。 西蓝花、小白菜、羽衣甘蓝和卷心菜都含有生物活性物质萝卜硫素。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "韩国泡菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "韩国泡菜本质上是一种含有益生菌的食品。 23韩国泡菜中的另一种细菌产物是丙酸，这是一种短链脂肪酸，可以降低胆固醇，减少炎症，防止动脉粥样硬化斑块的形成，并提高消化能力。",
+   "evidence": [
+    {
+     "finding": "这项研究的目的是确定韩国泡菜是否能改善这些人的代谢状况，以及新鲜泡菜和深度发酵泡菜之间是否有区别。"
+    }
+   ],
+   "dosage": "每天1.2杯（代谢综合征/肥胖）；每天1.2杯（高血压）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1.2杯",
+     "disease": "代谢综合征/肥胖",
+     "estimated": false
+    },
+    {
+     "dose": "每天1.2杯",
+     "disease": "高血压",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "奇异果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "56因此，奇异果具有益生元的作用，可以打造有益的肠道细菌，降低炎症反应。 正如我们在第八章了解到的，奇异果能对微生物组产生有益的影响。 奇异果还含有高水平的维生素C、绿原酸和奎尼酸，每一种都有抗氧化作用。",
+   "evidence": [
+    {
+     "finding": "新加坡国立大学的研究人员进行了一项研究，探查奇异果对肠道微生物组的影响。"
+    },
+    {
+     "finding": "7苏格兰罗伊特研究所的研究人员检测了奇异果减少DNA损伤的能力。"
+    },
+    {
+     "finding": "当研究人员更仔细地观察DNA时，他们发现每天吃三个奇异果实际上能使DNA的修复活性增加66%。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "甘草",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "迷迭香、牛至、姜黄、甘草和肉桂都有抗血管生成作用。 甘草所含的众多生物活性物质包括异丙基喹啉、光甘草定和18β-甘草次酸。 18β-甘草次酸是一种天然甜味剂，甜度是糖的50倍，但不会显著提高血糖。",
+   "evidence": [
+    {
+     "finding": "蒙大拿州立大学研究甘草的科学家发现，甘草甜素能提高人体对病毒感染的免疫力。"
+    },
+    {
+     "finding": "35他们的研究结果表明，给老鼠喂食甘草甜素能使它们的身体清除病毒的能力提高50%。"
+    },
+    {
+     "finding": "这种类型的研究为甘草等传统药物可以带来益处提供了科学依据，说明甘草可以促进免疫健康。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [
+    "这意味着大量食用甘草会导致盐潴留和高血压，36还会改变血液中的钾含量，而钾会影响心脏，还会与某些药物相互作用。",
+    "37由于其潜在的副作用，在使用甘草补充剂时应格外小心。",
+    "当科学家将甘草提取物的抗肿瘤效果与老鼠的化疗效果进行比较时，他们发现喂食甘草提取物可以取得化疗61%的抗肿瘤效果，却没有副作用。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "荔枝",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "夏威夷果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": "每天17颗（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天17颗",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "鲭鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "鲭鱼、三文鱼、沙丁鱼、青鱼和剑鱼都是有益的，可以使患年龄相关性黄斑变性的风险降低32%。",
+   "evidence": [],
+   "dosage": "每周1+份（年龄相关性黄斑变性）；每天3.5盎司（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每周1+份",
+     "disease": "年龄相关性黄斑变性",
+     "estimated": false
+    },
+    {
+     "dose": "每天3.5盎司",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "杧果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "尽管杧果含有多种具有生物活性的类胡萝卜素，使果肉呈现橘黄色，但它还含有一种独特的生物活性物质——杧果苷，具有抗肿瘤、抗糖尿病和促进再生的特性。 32在实验动物中，杧果苷被证明可以通过再生胰腺中的胰岛β细胞来改善血糖控制，其中，胰岛β细胞产生胰岛素。 33其他科学家已经证明杧果苷可以促进骨骼再生。",
+   "evidence": [
+    {
+     "finding": "中国西南部的四川省医学科学院·四川省人民医院、四川大学和乐山市人民医院的科学家发现，杧果苷能让老鼠胰腺中胰岛β细胞的数量增加67%，并能激活再生基因和生产胰岛素的基因，从而提高老鼠胰岛素的分泌量。"
+    },
+    {
+     "finding": "34这些实验研究采用了注射杧果苷法，因此我们无法直接将剂量换算成杧果食用量，但结果表明杧果苷具有显著的生物活性。"
+    }
+   ],
+   "dosage": "每天2个（食管癌）；每天2个（头颈癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2个",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2个",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "菲律宾蛤仔",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "地中海鲈鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "明斯特奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "属发酵奶酪，含益生菌与维生素K2等成分，可滋养肠道微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "菜豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "当科学家对吃豆子的老鼠的肠道进行实际检测时，他们发现吃菜豆的老鼠结肠上部分泌保护性黏液的细胞增加了60%，而吃黑豆的老鼠增加了120%。",
+   "evidence": [
+    {
+     "finding": "安大略省圭尔夫大学和加拿大农业与农业食品部研究了菜豆和黑豆这两种豆类对肠道微生物组的影响。"
+    },
+    {
+     "finding": "这些研究表明黑豆和菜豆都有助于肠道健康。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "油桃",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": "每天2个（食管癌）；每天2个（头颈癌）",
+   "cautions": [],
+   "_coverage": "list-only",
+   "dosages": [
+    {
+     "dose": "每天2个",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2个",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "橄榄油（特级初榨橄榄油）",
+   "aliases": [
+    "特级初榨橄榄油"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "50随后，它们被喂以富含ω-3多不饱和脂肪酸的橡子作为食物，橡子提供了高含量的油酸，就像橄榄油一样。 西班牙、意大利和希腊是当今橄榄油的主要生产国，而且这三个国家都种植富含具有生物活性的多酚的橄榄品种。 特级初榨橄榄油（EVOO）是由压榨橄榄制成的，不含任何化学物质，未经提炼，并含有最高水平的生物活性物质和最佳的口感。",
+   "evidence": [
+    {
+     "finding": "意大利马里奥·内格里药理研究所和米兰大学进行了一项研究，调查了意大利2.7万名食用特级初榨橄榄油、黄油、人造黄油和种子油的人。"
+    },
+    {
+     "finding": "64研究人员分析了他们的摄入量与不同类型癌症之间的关系，发现每天食用3~4汤匙橄榄油可以将食管癌的风险降低70%，喉癌的风险降低60%，口腔癌和鼻咽癌的风险降低60%，卵巢癌的风险降低32%，结直肠癌的风险降低17%，乳腺癌的风险降低11%。"
+    },
+    {
+     "finding": "西班牙科尔多瓦大学的研究人员调查了20名健康的老年人（65岁以上的10名男性和10名女性），他们食用含有特级初榨橄榄油的地中海饮食，或者高饱和脂肪酸的饮食（脂肪含量为38%的黄油），或者低脂肪、高碳水化合物的饮食（核桃、饼干、果酱、面包），持续4周。"
+    },
+    {
+     "finding": "塔夫茨大学、马萨诸塞大学、西班牙食品科学技术和营养研究所的研究人员设计了一项临床研究，看看用特级初榨橄榄油替代典型的美国饮食中所使用的食用油（黄油和玉米油）是否会改善一个人的免疫反应。"
+    },
+    {
+     "finding": "西班牙格拉萨研究所的一项研究比较了在由单一品种的橄榄制成的四种西班牙特级初榨橄榄油（阿尔贝吉纳、欧西布兰卡、曼萨尼亚、皮瓜尔）中发现的多酚。"
+    }
+   ],
+   "dosage": "每天3~4汤匙（乳腺癌）；每天3~4汤匙（结直肠癌）；每天3~4汤匙（喉癌）",
+   "cautions": [
+    "橄榄油也有助于减少身体对过敏原的反应。"
+   ],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天3~4汤匙",
+     "disease": "乳腺癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天3~4汤匙",
+     "disease": "结直肠癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天3~4汤匙",
+     "disease": "喉癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "洋葱",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "乌龙茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "他们发现，茶可以使有益菌双歧杆菌和乳酸菌增加3%，并且使有害的溶组织梭菌减少4%，其中乌龙茶的效果最好。 令人惊讶的是，与绿茶或乌龙茶相比，红茶多酚的总体表现更好。 总的来说，喝红茶、乌龙茶和绿茶可以增加有益细菌，减少有害细菌，并帮助微生物组产生有益于健康的短链脂肪酸。",
+   "evidence": [
+    {
+     "finding": "中国宁波大学和温州科技职业学院的科学家进行了一项研究，测试绿茶、乌龙茶和红茶对肠道细菌的影响——这三种茶都有有益效果。"
+    },
+    {
+     "finding": "研究者用取自年轻、健康志愿者的粪便样本分别培育出了绿茶、乌龙茶和红茶的茶多酚，然后在实验室里观察微生物组的变化。"
+    },
+    {
+     "finding": "该研究没有具体询问哪种茶，但绿茶和乌龙茶是中国人最常喝的茶。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "牛至",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "迷迭香、牛至、姜黄、甘草和肉桂都有抗血管生成作用。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "太平洋牡蛎",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "太平洋牡蛎正如我在第九章告诉大家的，太平洋牡蛎有保护DNA的特性。 中国山东大学的科学家从当地的鱼市购买了太平洋牡蛎，并从中提取了刺激免疫系统的肽。 中国台湾中台科技大学的一组科学家发现，太平洋牡蛎含有一种刺激免疫系统的多糖。",
+   "evidence": [
+    {
+     "finding": "太平洋牡蛎如果你爱吃牡蛎，那么你会喜欢这个研究结果：牡蛎能保护你的DNA。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "桃",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "25在选择核果时，谈不上选择的好坏，但是有个建议或许有用：李子的抗癌多酚含量是桃子的三倍。 树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。",
+   "evidence": [
+    {
+     "finding": "西班牙科尔多瓦大学的研究人员调查了20名健康的老年人（65岁以上的10名男性和10名女性），他们食用含有特级初榨橄榄油的地中海饮食，或者高饱和脂肪酸的饮食（脂肪含量为38%的黄油），或者低脂肪、高碳水化合物的饮食（核桃、饼干、果酱、面包），持续4周。"
+    },
+    {
+     "finding": "韩国梨花女子大学、首尔国立大学和成均馆大学的科学家研究了核桃提取物杀死肿瘤干细胞的能力。"
+    },
+    {
+     "finding": "核桃对肿瘤干细胞的强效性可能有助于解释一项对826名结肠癌三期患者进行的研究的结果。"
+    },
+    {
+     "finding": "慕尼黑大学的研究人员对135名年龄在50岁以上的健康人士进行了研究，并将他们分成两组，一组吃富含核桃的食物（大约每天21.5个核桃），另一组吃不含坚果的食物，持续8周。"
+    },
+    {
+     "finding": "66当比较研究前后的粪便样本时，吃核桃的人体内的有益细菌双歧杆菌和厚壁菌的数量显著增加，而这两种细菌能产生抗炎短链脂肪酸（丁酸盐、丙酸盐、醋酸盐）。"
+    }
+   ],
+   "dosage": "每天2个（食管癌）；每天2个（头颈癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2个",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2个",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "碧根果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "薄荷",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有熊果酸的食物熊果酸是一种强大的生物活性物质，属于三萜类化合物，存在于人参、迷迭香、薄荷和包括苹果皮在内的果皮中。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "松子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 38相比之下，杜松子酒或伏特加等鸡尾酒是蒸馏酒精饮料，不含多酚。",
+   "evidence": [
+    {
+     "finding": "研究人员随后比较了啤酒和杜松子酒的效果，发现与啤酒相比，喝杜松子酒的男性血液中的循环内皮祖细胞有所减少，干细胞募集蛋白也更少。"
+    },
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": "每天1/4杯（结直肠癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1/4杯",
+     "disease": "结直肠癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "粉红葡萄柚",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含番茄红素的食物：番茄、西瓜、番石榴、粉红葡萄柚你下次去海滩的时候，可以考虑在出发前喝一小杯番茄、西瓜、粉红葡萄柚或番石榴汁。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "开心果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 白藜芦醇含量高的食物和饮料白藜芦醇是一种生物活性物质，大家都知道它存在于葡萄、红葡萄酒和葡萄汁中，但是它也存在于蓝莓、蔓越莓、花生，甚至开心果中。",
+   "evidence": [
+    {
+     "finding": "韩国首尔国立大学的科学家发现，红葡萄酒、葡萄、花生、开心果、黑巧克力和蔓越莓中所含的生物活性物质白藜芦醇可以对60%的乳腺癌干细胞的生长产生干扰作用。"
+    },
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "李子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "25在选择核果时，谈不上选择的好坏，但是有个建议或许有用：李子的抗癌多酚含量是桃子的三倍。 含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。 富含绿原酸的食物绿原酸是另一种强大的生物活性物质，大量存在于咖啡中，也存在于红茶、蓝莓、桃子、新鲜李子和李子干、茄子，甚至竹笋中。",
+   "evidence": [],
+   "dosage": "每天2个（食管癌）；每天2个（头颈癌）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天2个",
+     "disease": "食管癌",
+     "estimated": false
+    },
+    {
+     "dose": "每天2个",
+     "disease": "头颈癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "石榴",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "71富含鞣花酸的食物包括栗子、黑莓、核桃和石榴。 例如，石榴汁含有大量的鞣花单宁，这是一种特殊的生物活性物质，大约70%的人可以将其代谢成另一种生物活性物质——尿石素A。 74饮用石榴汁给微生物组带来的益处归功于其生物活性物质——鞣花单宁。",
+   "evidence": [
+    {
+     "finding": "在这些患者中，连续4周每天喝1杯纯石榴汁会使阿克曼氏菌的数量增加71%。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "鲳鲹鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "帕尔马火腿",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "把帕尔马火腿和伊比利亚火腿称为健康食品是不是好得令人难以置信？是的，但不能仅仅因为它们含有有益的ω-3多不饱和脂肪酸就忽视它们的缺点。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "南瓜子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "亚麻籽、葵花子、芝麻、南瓜子和奇亚籽等种子都是营养丰富的零食，含有一种叫作木脂素的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "绿叶菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "红菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "虹鳟鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "覆盆子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "30季节性浆果，如草莓、覆盆子、黑莓、蓝莓和蔓越莓，可以增强你身体的血管生成防御。 31覆盆子的一种特殊的变种是黑覆盆子，颜色之深反映了它生物活性的高浓度。 24黑覆盆子黑覆盆子的深色和酸味表明，它含有许多有效的生物活性物质，如鞣花酸、鞣花单宁、花青素和槲皮素。",
+   "evidence": [
+    {
+     "finding": "用黑覆盆子对癌前病变[1]巴雷特食管患者进行了临床试验，以观察其效果。"
+    },
+    {
+     "finding": "研究结果表明，黑覆盆子能降低病变的侵袭性，减少预示癌症发展的细胞变化。"
+    },
+    {
+     "finding": "然后研究人员每天给患者服用黑覆盆子粉或安慰剂，总共服用12周。"
+    },
+    {
+     "finding": "研究人员测量食用黑覆盆子粉的人的血管硬度时发现这些人的血管硬度在12周内有所下降，这反映了他们的血管更健康，得到了更多的循环干细胞带来的益处。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "红黑皮番茄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "22红黑皮番茄比红皮番茄含有更多的番茄红素，是黄皮番茄的1000多倍。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "红鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "红叶莴苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "含有槲皮素的食物包括刺山柑、洋葱、红叶莴苣、青辣椒、蔓越莓、黑李子和苹果。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "红鲻鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "红葡萄酒（赤霞珠、品丽珠、味而多）",
+   "aliases": [
+    "赤霞珠",
+    "品丽珠",
+    "味而多"
+   ],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "不过，红葡萄酒也含有其他食物中常见的有益多酚，如儿茶素、没食子酸、芦丁、槲皮素和咖啡酸，以及其他已知的抗血管生成物质。 白藜芦醇含量高的食物和饮料白藜芦醇是一种生物活性物质，大家都知道它存在于葡萄、红葡萄酒和葡萄汁中，但是它也存在于蓝莓、蔓越莓、花生，甚至开心果中。 增强干细胞活性的饮料红葡萄酒适量饮用红葡萄酒有益于健康。",
+   "evidence": [
+    {
+     "finding": "55北卡罗来纳州结肠癌研究跟踪了2044人，发现了类似的结果，具体来说，每天喝不到一杯红葡萄酒与结直肠癌的患病风险降低27%有关。"
+    },
+    {
+     "finding": "20白藜芦醇在实际摄入过程中面临的挑战是，它在红葡萄酒和大多数食物中的含量太少，所以人们需要摄入大量葡萄酒才能与大多数研究的用量相匹配。"
+    },
+    {
+     "finding": "意大利马里奥·内格里药理研究所的研究人员分析了13项关于红葡萄酒及其对心血管疾病影响的临床研究，这一综合研究涉及209418人。"
+    },
+    {
+     "finding": "韩国首尔国立大学的科学家发现，红葡萄酒、葡萄、花生、开心果、黑巧克力和蔓越莓中所含的生物活性物质白藜芦醇可以对60%的乳腺癌干细胞的生长产生干扰作用。"
+    },
+    {
+     "finding": "西班牙巴塞罗那自治大学食品科学研究院的研究人员研究了喝一大杯红葡萄酒（250毫升）对粪便中红葡萄酒多酚的影响。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "罗马花椰菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "迷迭香",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "迷迭香、牛至、姜黄、甘草和肉桂都有抗血管生成作用。 含有熊果酸的食物熊果酸是一种强大的生物活性物质，属于三萜类化合物，存在于人参、迷迭香、薄荷和包括苹果皮在内的果皮中。 香草地中海菜肴中常用的多种香草都含有一种叫作迷迭香酸的生物活性物质，因最初在迷迭香中被发现而得名。",
+   "evidence": [
+    {
+     "finding": "波兰波兹南大学的科学家研究了迷迭香酸的表观遗传效应，发现它可以防止人类乳腺癌细胞中的肿瘤抑制基因被阻断。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "芜菁甘蓝",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "三文鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "鲭鱼、三文鱼、沙丁鱼、青鱼和剑鱼都是有益的，可以使患年龄相关性黄斑变性的风险降低32%。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "圣马扎诺番茄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "沙丁鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "鲭鱼、三文鱼、沙丁鱼、青鱼和剑鱼都是有益的，可以使患年龄相关性黄斑变性的风险降低32%。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "德国酸菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "16仅仅一杯德国酸菜就含有多达5万亿个细菌。 21除了益生菌及其产生的生物活性物质，德国酸菜也是膳食纤维的良好来源，为微生物组提供营养。",
+   "evidence": [
+    {
+     "finding": "人们对德国酸菜和健康之间的关系进行了大量研究。"
+    },
+    {
+     "finding": "值得注意的是，芬兰自然资源研究所的食品科学家发现，德国酸菜中异硫氰酸酯的含量实际上比生卷心菜中的要高。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "海鲷",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "海参",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "美食爱好者们欢呼吧（我支持你）：像腌鲻鱼卵（俗称乌鱼子）、墨鱼汁和海参这样的美食都具有强大的抗血管生成活性。 亚洲的一种美食——海参，也富含这种脂肪酸。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "煎茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "最引人注目的发现在于，当我们跨越文化，将煎茶（日本）与茉莉花茶（中国）混合在一起时，形成的混合茶对血管生长产生了协同作用，其抗血管生成的效力比单独一种高出一倍多。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "芝麻",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "亚麻籽、葵花子、芝麻、南瓜子和奇亚籽等种子都是营养丰富的零食，含有一种叫作木脂素的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "大豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "1993年，在德国海德堡大学工作的希腊科学家西奥多·福特西斯发表了一篇开创性的论文，他发现，健康的日本男性和女性食用大豆后，尿液中含有一种名为染料木黄酮的天然物质，这种物质具有强大的抗癌作用。 大豆含有抗血管生成的生物活性物质，被称为异黄酮，特别是染料木黄酮、大豆素、雌马酚和大豆抗毒素。 10大豆生物活性物质不仅抑制癌症的生长，还通过其抗血管生成活性来阻止动脉粥样硬化斑块的生长。",
+   "evidence": [
+    {
+     "finding": "研究人员认为，大豆的这一特性可能有助于解释为何与西方饮食相比，食用亚洲植物性饮食的人罹患某些致命癌症的概率较低。"
+    },
+    {
+     "finding": "抗血管生成的食物大豆在福特西斯对日本村民的尿液进行研究之后，研究人员已经证实，大豆食品含有强效的抗血管生成特性，可在食用后被人体吸收。"
+    },
+    {
+     "finding": "大量公开的研究都证明了大豆的益处：吃更多大豆食品的人降低了患许多与血管生成相关的疾病的风险，包括乳腺癌、前列腺癌和冠心病。"
+    },
+    {
+     "finding": "11亚洲的研究人员报告说，食用大豆可以将患心血管疾病的风险降低16%。"
+    },
+    {
+     "finding": "科学事实是：在人体研究中，大豆中的植物雌激素并不会增加乳腺癌的发病率。"
+    }
+   ],
+   "dosage": "每天1.2杯（乳腺癌）",
+   "cautions": [
+    "12人们普遍存在一种误解，认为女性应该避免食用大豆，因为他们相信天然植物雌激素会导致乳腺癌。"
+   ],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1.2杯",
+     "disease": "乳腺癌",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "刺龙虾",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "西葫芦花",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、再生、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "墨鱼汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "美食爱好者们欢呼吧（我支持你）：像腌鲻鱼卵（俗称乌鱼子）、墨鱼汁和海参这样的美食都具有强大的抗血管生成活性。 墨鱼汁墨鱼汁通常来自墨鱼，含有生物活性物质，不仅能抑制血管生成，还能保护干细胞。 结果表明，与没有喝墨鱼汁的老鼠相比，被喂食了墨鱼汁的老鼠明显能够保护骨髓中的干细胞，因此这些老鼠能够再生更多的血细胞，包括免疫细胞。",
+   "evidence": [
+    {
+     "finding": "该研究表明墨鱼汁可以保护和增强遭受辐射损伤后的干细胞的再生能力。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "斯蒂尔顿奶酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "属发酵奶酪，含益生菌与维生素K2等成分，可滋养肠道微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "草莓",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "30季节性浆果，如草莓、覆盆子、黑莓、蓝莓和蔓越莓，可以增强你身体的血管生成防御。 草莓是一种叫作鞣花酸的生物活性物质的重要来源，而鞣花酸具有很强的抗血管生成活性。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "无核葡萄干",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "许多干果，如无核葡萄干、樱桃干、蔓越莓干和蓝莓干，都含有熊果酸，因为它们在晒干时果皮完好无损。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "葵花子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "亚麻籽、葵花子、芝麻、南瓜子和奇亚籽等种子都是营养丰富的零食，含有一种叫作木脂素的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [
+    "松饼有两种：一种用大量（过量）的饱和脂肪（精制棕榈油）制成，另一种用多不饱和脂肪（葵花子油）制成。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "剑鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "鲭鱼、三文鱼、沙丁鱼、青鱼和剑鱼都是有益的，可以使患年龄相关性黄斑变性的风险降低32%。 虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [
+    "虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "橘红色番茄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "一种被称为橘红色番茄的传统品种也值得注意，因为它天然含有高浓度的顺式番茄红素，更容易被肠道吸收。",
+   "evidence": [
+    {
+     "finding": "俄亥俄州立大学的研究人员在一项临床试验中发现，用橘红色番茄制成的番茄汁在血液中的吸收效果是普通红色番茄制成的番茄汁的8.5倍。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "特雷维索菊苣",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "菊苣类蔬菜，富含菊粉等益生元膳食纤维，可滋养肠道有益菌群。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "铁观音绿茶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    }
+   ],
+   "why": "绿茶的一种，含EGCG等儿茶素多酚，具抗血管生成、抗氧化与免疫调节作用。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "category"
+  },
+  {
+   "name_cn": "金枪鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [
+    "虽然金枪鱼、剑鱼、青鱼和其他处于食物链较高级的大型鱼类味道鲜美，但食用它们存在一定的危险，它们往往含有高水平的汞，所以食用这些鱼时要谨慎，而且一定要适量。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "姜黄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "迷迭香、牛至、姜黄、甘草和肉桂都有抗血管生成作用。 姜黄中主要的生物活性成分是姜黄素，它具有抗炎、抗氧化、抗血管生成和促进再生的特性。 姜黄里的主要生物活性成分是姜黄素。",
+   "evidence": [
+    {
+     "finding": "33在韩国，同一个研究小组将取自大脑的健康的神经干细胞暴露在姜黄素中，看看会发生什么。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [
+    "而炎症破坏血管壁，导致血管因胆固醇斑块而变窄，但姜黄素的表观遗传作用能够保护心脏免受炎症的影响，避免因动脉阻塞而最终导致心脏病发作。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "芜菁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(抗)、微生物组、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "核桃",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "树坚果（核桃、碧根果、杏仁、腰果、开心果、松子、夏威夷果）和豆类坚果不仅是一种受欢迎的零食，还含有强有力的抗血管生成的ω-3多不饱和脂肪酸。 如前所述，吃核桃可以降低患结肠癌的风险，还可以提高结肠癌患者的生存率。 71富含鞣花酸的食物包括栗子、黑莓、核桃和石榴。",
+   "evidence": [
+    {
+     "finding": "西班牙科尔多瓦大学的研究人员调查了20名健康的老年人（65岁以上的10名男性和10名女性），他们食用含有特级初榨橄榄油的地中海饮食，或者高饱和脂肪酸的饮食（脂肪含量为38%的黄油），或者低脂肪、高碳水化合物的饮食（核桃、饼干、果酱、面包），持续4周。"
+    },
+    {
+     "finding": "韩国梨花女子大学、首尔国立大学和成均馆大学的科学家研究了核桃提取物杀死肿瘤干细胞的能力。"
+    },
+    {
+     "finding": "核桃对肿瘤干细胞的强效性可能有助于解释一项对826名结肠癌三期患者进行的研究的结果。"
+    },
+    {
+     "finding": "慕尼黑大学的研究人员对135名年龄在50岁以上的健康人士进行了研究，并将他们分成两组，一组吃富含核桃的食物（大约每天21.5个核桃），另一组吃不含坚果的食物，持续8周。"
+    },
+    {
+     "finding": "66当比较研究前后的粪便样本时，吃核桃的人体内的有益细菌双歧杆菌和厚壁菌的数量显著增加，而这两种细菌能产生抗炎短链脂肪酸（丁酸盐、丙酸盐、醋酸盐）。"
+    }
+   ],
+   "dosage": "例如，正如本书第二部分所讨论的，对结肠癌患者进行的研究表明，每周吃2份树坚果（14个核桃）可以降低42%的癌症复发风险。",
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "西瓜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含番茄红素的食物：番茄、西瓜、番石榴、粉红葡萄柚你下次去海滩的时候，可以考虑在出发前喝一小杯番茄、西瓜、粉红葡萄柚或番石榴汁。",
+   "evidence": [
+    {
+     "finding": "正是由于这些研究结果，下次去看牙医或者登机之前可以考虑喝一小杯番茄汁或西瓜汁，因为牙医可能会给你的牙齿拍X光片，而飞行过程中的辐射则是无法避免的。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [
+    "正是由于这些研究结果，下次去看牙医或者登机之前可以考虑喝一小杯番茄汁或西瓜汁，因为牙医可能会给你的牙齿拍X光片，而飞行过程中的辐射则是无法避免的。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "黄尾鱼",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "anti"
+    },
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "芦笋",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "angiogenesis",
+     "effect": "pro"
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：血管生成(促)、微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "苦瓜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "黑果腺肋花楸",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "芹菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "洋甘菊含有芹菜素、咖啡酸、绿原酸等具有抗血管生成活性的生物活性物质。 中国芹菜的叶子、茎和种子都是可食用的，并且含有多种促进健康的生物活性物质，其中一种就是3-正丁基苯酞（NBP）。 293-正丁基苯酞也存在于含有芹菜籽提取物的补充剂中，可以改善大脑循环，降低大脑炎症，使神经生长，并减少中风对大脑的损害。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "中国芹菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "中国芹菜的叶子、茎和种子都是可食用的，并且含有多种促进健康的生物活性物质，其中一种就是3-正丁基苯酞（NBP）。 虽然这些结果来自一种药物形式的3-正丁基苯酞，但它表明，中国芹菜中含有的一种生物活性物质具有激活干细胞的特性，这可能有助于中风等大病之后的器官愈合和再生。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "芥蓝",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "康科德葡萄汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "康科德葡萄汁除了上一章所介绍的保护DNA的特性，康科德葡萄汁还具有增强免疫力的作用。 血液分析显示，饮用康科德葡萄汁的受试者比饮用之前多了27%起保护作用的γδT细胞。",
+   "evidence": [
+    {
+     "finding": "22位于盖恩斯维尔的佛罗里达大学研究蔓越莓汁作用的那组研究人员还对康科德葡萄汁及其对免疫系统的影响进行了随机、以安慰剂做对照的临床研究。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "枸杞",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "葡萄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "虽然葡萄酒含有数百种生物活性化合物，但其中最著名的是白藜芦醇。 不过，红葡萄酒也含有其他食物中常见的有益多酚，如儿茶素、没食子酸、芦丁、槲皮素和咖啡酸，以及其他已知的抗血管生成物质。 54并非所有葡萄酒都一样，因为葡萄的品种、品质、生产年份和地点的不同都会影响其抗血管生成的特性。",
+   "evidence": [
+    {
+     "finding": "葡萄牙布拉加的米尼奥大学的研究人员发现，洋甘菊茶可以通过干扰激活血管细胞开始生长血管所需的信号，来抑制血管生成。"
+    },
+    {
+     "finding": "在血管生成基金会，我们对同一酿酒厂（年份葡萄酒酒庄）、同一年份、同一产地的不同葡萄品种酿制的六种不同葡萄酒的抗血管生成活性进行了研究。"
+    },
+    {
+     "finding": "流行病学研究支持葡萄酒对癌症的抗血管生成作用。"
+    },
+    {
+     "finding": "欧洲癌症与营养前瞻性调查-诺福克研究对24244人进行了长达11年的跟踪调查，发现每天喝一杯葡萄酒可以使患结直肠癌的风险降低39%。"
+    },
+    {
+     "finding": "55北卡罗来纳州结肠癌研究跟踪了2044人，发现了类似的结果，具体来说，每天喝不到一杯红葡萄酒与结直肠癌的患病风险降低27%有关。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [
+    "在为了消灭肠道细菌而给老鼠使用广谱抗生素（环丙沙星、甲硝唑或万古霉素）之后，所有老鼠对葡萄糖耐量试验的反应都相似，这表明人工甜味剂与微生物组之间的相互作用与观察到的葡萄糖耐受不良的现象有关。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "四季豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "13四季豆四季豆（特别是“快乐女士”品种的四季豆，一种普通四季豆）所含的一种成分已被证明可以保护内皮祖细胞免受自由基的氧化性损伤，并提高其存活率。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "芥菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "桃子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "25在选择核果时，谈不上选择的好坏，但是有个建议或许有用：李子的抗癌多酚含量是桃子的三倍。 富含绿原酸的食物绿原酸是另一种强大的生物活性物质，大量存在于咖啡中，也存在于红茶、蓝莓、桃子、新鲜李子和李子干、茄子，甚至竹笋中。 桃子、杏和杧果等核果含有绿原酸，这种生物活性物质也能促进阿克曼氏菌的生长。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "花生",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "白藜芦醇含量高的食物和饮料白藜芦醇是一种生物活性物质，大家都知道它存在于葡萄、红葡萄酒和葡萄汁中，但是它也存在于蓝莓、蔓越莓、花生，甚至开心果中。",
+   "evidence": [
+    {
+     "finding": "韩国首尔国立大学的科学家发现，红葡萄酒、葡萄、花生、开心果、黑巧克力和蔓越莓中所含的生物活性物质白藜芦醇可以对60%的乳腺癌干细胞的生长产生干扰作用。"
+    },
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "柿子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "紫土豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "61他们找了一些患结肠癌风险很高的老鼠，在实验室里连续一周每天喂它们一个紫土豆，然后比较了紫土豆与一种叫作舒林酸的抗炎药的效果。 科学家用不同的方法制备了紫土豆，包括烘烤、切块和冷冻干燥，但即使是在不同的条件和制备技术下，能够抗击癌症干细胞的生物活性成分看起来仍然很稳定。",
+   "evidence": [
+    {
+     "finding": "宾夕法尼亚州立大学的科学家研究了紫土豆对肿瘤干细胞的影响。"
+    },
+    {
+     "finding": "当研究人员在显微镜下更加仔细地检查结肠组织时，他们发现，与没有吃紫土豆的那组老鼠相比，吃紫土豆的老鼠结肠癌干细胞的死亡率增加了40%。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "蛏子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "米糠",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "15米糠稻谷来自田地，外面覆盖着一层坚硬、可食用、富含维生素的麸皮。 17干细胞的一项工作是保护血管内壁不受损伤，食用米糠使得动脉粥样硬化斑块减少到原来的5/13。",
+   "evidence": [
+    {
+     "finding": "来自西班牙塞维利亚大学、莱里达大学，德国萨尔大学和莱比锡大学的研究人员发现，米糠中的阿魏酸可以保护和提高内皮祖细胞的活性和存活率。"
+    },
+    {
+     "finding": "综上所述，这些研究表明米糠可以保护参与修复高脂肪饮食引起的血管损伤的干细胞。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "藏红花",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "海鲈",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "富含ω-3多不饱和脂肪酸等海洋来源生物活性物质，支持血管生成、再生与DNA保护防御系统。",
+   "evidence": [],
+   "dosage": "每天3盎司（富含ω-3鱼类/贝类通用剂量）",
+   "cautions": [],
+   "_coverage": "category",
+   "dosages": [
+    {
+     "dose": "每天3盎司",
+     "disease": "结直肠癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    },
+    {
+     "dose": "每天3盎司",
+     "disease": "乳腺癌",
+     "estimated": false,
+     "basis": "品类通用（富含ω-3脂肪酸的鱼类和贝类）"
+    }
+   ]
+  },
+  {
+   "name_cn": "菠菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "45与菠菜等植物产生的维生素K1不同，维生素K2是由细菌产生的，具有抗血管生成的特性。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "牛皮菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "百里香",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "松露",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "山葵",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "西洋菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：再生、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "全谷物",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "regeneration",
+     "effect": null
+    },
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "全麦全谷物食品更健康，因为它包括谷物的外壳，其中含有纤维，也包括含有多种具有生物活性的多酚的内芯。 这种饮食模式的特点在于它包括水果、蔬菜、全谷物、豆类、坚果、橄榄油和鱼——多样性是其特征，每种食物都含有各自丰富的激活健康防御的生物活性物质。",
+   "evidence": [
+    {
+     "finding": "流行病学研究表明，吃全谷物食物可以降低许多疾病的患病风险，包括心血管疾病和糖尿病。"
+    },
+    {
+     "finding": "调查结果揭示了四种来自现实生活的饮食模式：（1）以水果、蔬菜、全谷物、坚果、鸡蛋、乳制品和茶为主的富含蔬菜的饮食模式；（2）“男子气概”模式（研究人员使用的术语），富含动物蛋白和酒精；（3）以米、红肉、泡菜为特色的传统模式；（4）高能量密度模式，主要食用高糖饮料、小麦粉和油炸食品。"
+    },
+    {
+     "finding": "51研究人员研究了这组人中的840名白人、非裔美国人和西班牙裔人，让他们记录自己在过去一年中对12个不同类别的食物的日常摄入量和频率：全谷物、细粮、水果、蔬菜、非煎炸海鲜、坚果和种子、乳制品、红肉、加工肉类（包括火腿、热狗、午餐肉、香肠、内脏和蹄髈）、油炸食品（包括土豆、鱼和鸡肉）、含糖汽水和咖啡。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "鸡油菌",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [
+    {
+     "finding": "实验室里的其他一些研究使用了香菇、舞茸、金针菇、鸡油菌和平菇等其他食用蘑菇的提取物，并证明它们也能激活免疫防御系统。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "鹰嘴豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "蔓越莓汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "增强免疫力的果汁蔓越莓汁多年来，喝蔓越莓汁一直被吹捧为预防膀胱感染的一种方法。 20他们招募了45名健康志愿者，让他们饮用蔓越莓汁或颜色与蔓越莓汁一模一样的安慰剂饮料，二者的卡路里含量相同，但后者不含蔓越莓或蔓越莓中的生物活性物质。 血液分析表明，饮用真正的蔓越莓汁对γδT细胞（一种特殊的免疫T细胞）有着有益的影响。",
+   "evidence": [
+    {
+     "finding": "在一项对老鼠进行的研究中，拉瓦尔大学和魁北克大学蒙特利尔分校的科学家测试了蔓越莓提取物的效果，提取物的量相当于人类每天喝一杯蔓越莓汁。"
+    },
+    {
+     "finding": "位于盖恩斯维尔的佛罗里达大学的研究人员设计了一项研究来研究蔓越莓汁如何影响免疫系统。"
+    },
+    {
+     "finding": "22位于盖恩斯维尔的佛罗里达大学研究蔓越莓汁作用的那组研究人员还对康科德葡萄汁及其对免疫系统的影响进行了随机、以安慰剂做对照的临床研究。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "金针菇",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [
+    {
+     "finding": "实验室里的其他一些研究使用了香菇、舞茸、金针菇、鸡油菌和平菇等其他食用蘑菇的提取物，并证明它们也能激活免疫防御系统。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "小扁豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "猴头菇",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "结果表明，猴头菇可以减少多达40%与肠道炎症相关的症状和蛋白质。",
+   "evidence": [
+    {
+     "finding": "猴头菇以其烹饪价值和药用特性而闻名，是中国江南大学的科学家研究的主题，以测试其对微生物组的影响。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "舞茸",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [
+    {
+     "finding": "实验室里的其他一些研究使用了香菇、舞茸、金针菇、鸡油菌和平菇等其他食用蘑菇的提取物，并证明它们也能激活免疫防御系统。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "羊肚菌",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "平菇",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [
+    {
+     "finding": "实验室里的其他一些研究使用了香菇、舞茸、金针菇、鸡油菌和平菇等其他食用蘑菇的提取物，并证明它们也能激活免疫防御系统。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "中国泡菜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "帕尔马干酪",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "帕尔马猪是按照传统方式饲养的，幼年时被喂以帕尔马干酪的乳清，因而肉质有坚果的味道；最后一个时期吃的是富含ω-3多不饱和脂肪酸的栗子。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "豌豆",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "石榴汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "例如，石榴汁含有大量的鞣花单宁，这是一种特殊的生物活性物质，大约70%的人可以将其代谢成另一种生物活性物质——尿石素A。 74饮用石榴汁给微生物组带来的益处归功于其生物活性物质——鞣花单宁。 富含番茄红素的食物：番茄、西瓜、番石榴、粉红葡萄柚你下次去海滩的时候，可以考虑在出发前喝一小杯番茄、西瓜、粉红葡萄柚或番石榴汁。",
+   "evidence": [
+    {
+     "finding": "在这些患者中，连续4周每天喝1杯纯石榴汁会使阿克曼氏菌的数量增加71%。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "牛肝菌",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "裸麦粗面包",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "对微生物组有益的食物裸麦粗面包除了真正的细菌，还有一种面包对微生物组有好处，那就是裸麦粗面包。 裸麦粗面包中的全黑麦具有益生元的作用，可以减少肠道内产生毒素的细菌的数量，从而使包括肠道在内的整个身体都更健康。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "香菇",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：微生物组、免疫。",
+   "evidence": [
+    {
+     "finding": "中国华南理工大学和千林女性营养与健康研究中心的科学家研究了香菇对日益衰老的微生物组的影响，他们给成年和老年老鼠喂食香菇提取物，为期4周。"
+    },
+    {
+     "finding": "实验室里的其他一些研究使用了香菇、舞茸、金针菇、鸡油菌和平菇等其他食用蘑菇的提取物，并证明它们也能激活免疫防御系统。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "酸面包",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "传统的酸面包是用含有乳酸菌的发酵剂制成的。 因此，即使酸面包中的罗伊氏乳杆菌在高温烤箱中被杀死，我们食用面包成品中残留的细菌仍可能对健康有益。",
+   "evidence": [
+    {
+     "finding": "47加拿大艾伯塔大学的科学家与中国华中农业大学和湖北工业大学的同行合作，研究了商用酸面包发酵剂中的这种细菌。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "番茄",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "番茄绝不是有毒的水果，它含有有用的生物活性物质，尤其是多种类胡萝卜素，如番茄红素、芦丁和β-隐藻黄素。 其中番茄红素最重要，因为它已被证明可以有效抑制血管生成。 虽然所有的番茄都含有番茄红素，但果皮的番茄红素含量是果肉的3~5倍，15所以带皮煮番茄是健康之道。",
+   "evidence": [
+    {
+     "finding": "流行病学研究证实番茄对健康有益。"
+    },
+    {
+     "finding": "30多项研究表明，食用番茄对前列腺癌有保护作用。"
+    },
+    {
+     "finding": "17哈佛大学健康专家随访研究调查了46719名男性的番茄红素摄入量，发现每周吃2~3杯番茄酱可以使患前列腺癌的风险降低30%，这与番茄红素对癌症的抗血管生成作用是一致的。"
+    },
+    {
+     "finding": "哪些品种具有最强的抗血管生成活性呢？一项对119种不同种类的番茄展开的研究表明，圣女果的番茄红素含量比其他番茄高24%。"
+    },
+    {
+     "finding": "俄亥俄州立大学的研究人员在一项临床试验中发现，用橘红色番茄制成的番茄汁在血液中的吸收效果是普通红色番茄制成的番茄汁的8.5倍。"
+    }
+   ],
+   "dosage": "每周摄入2杯番茄酱有助于降低患前列腺癌的风险并不意味着你每天喝1加仑[1]就能得到更多的保护。",
+   "cautions": [
+    "把新鲜的番茄放在室温下，避免阳光直射，从藤上摘下来或从市场上买回家的番茄要在几天内食用完。",
+    "正是由于这些研究结果，下次去看牙医或者登机之前可以考虑喝一小杯番茄汁或西瓜汁，因为牙医可能会给你的牙齿拍X光片，而飞行过程中的辐射则是无法避免的。"
+   ],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "白蘑菇",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "科学家发现，吃白蘑菇的老鼠肠道炎症更轻，受感染后造成的损伤更小，这表明吃蘑菇对肠道有保护作用。 白蘑菇是生物活性物质的良好来源，包括刺激免疫系统的膳食纤维β-葡聚糖。",
+   "evidence": [
+    {
+     "finding": "澳大利亚西悉尼大学的研究人员对20名健康的志愿者进行了研究，这些志愿者被要求正常饮食，或在正常饮食之外添加白蘑菇。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "酸奶",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "microbiome",
+     "effect": null
+    }
+   ],
+   "why": "与酸奶一样，它能给你的肠道提供大量健康的细菌和生物活性物质。 每一份酸奶含有大约10亿个细菌。 与此同时，酸奶有益生菌的作用，能为细菌提供营养。",
+   "evidence": [
+    {
+     "finding": "但是，直到保加利亚的一名研究当地酸奶微生物的医科学生发现了乳酸菌，人们才知道这种细菌确实存在。"
+    },
+    {
+     "finding": "俄亥俄州扬斯敦州立大学的研究人员对6名健康的志愿者进行了一项小规模的研究，让他们连续42天每天饮用一杯酸奶，其摄入量与欧洲和澳大利亚酸奶爱好者的摄入量大致相同。"
+    },
+    {
+     "finding": "41在为期6周的研究中，酸奶每3~4天被提供一次。"
+    },
+    {
+     "finding": "研究人员发现，食用酸奶后，不同种类促进健康的乳酸菌的数量总体上有所增加。"
+    },
+    {
+     "finding": "不同个体之间的细菌变化差异很大（另一项研究甚至表明，男性和女性体内的微生物对酸奶的反应不同42）。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "针叶樱桃",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "杏仁酱",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "罗勒",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "巴西坚果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "西蓝花苗",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "记住，西蓝花含有萝卜硫素，这是一种有效的生物活性物质，能激活免疫系统，而且出乎意料的是，西蓝花苗中萝卜硫素的含量是普通成熟西蓝花的100倍。 13他们想知道西蓝花苗是否能帮助身体在接种疫苗后增强反应能力。",
+   "evidence": [
+    {
+     "finding": "北卡罗来纳大学教堂山分校、斯坦福大学和瑞士巴塞尔大学儿童医院的研究人员通过一项涉及流感疫苗的临床试验，研究了食用西蓝花苗对免疫系统的影响。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "卡姆果",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护、免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "腰果酱",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "葡萄柚",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "富含番茄红素的食物：番茄、西瓜、番石榴、粉红葡萄柚你下次去海滩的时候，可以考虑在出发前喝一小杯番茄、西瓜、粉红葡萄柚或番石榴汁。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "榛子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "马郁兰",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "混合浆果汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "德国凯撒斯劳滕大学进行的一项研究招募了18名健康的男性志愿者6，并让他们喝一种混合浆果汁，由红葡萄、黑莓、酸樱桃、黑加仑和花楸果（也称野樱莓）果汁制成。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "橙汁",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "如果喝橙汁有保护作用，当细胞暴露在漂白剂中时，DNA受到的损伤就会变小。 与饮用富含维生素的糖水相比，饮用橙汁的人的DNA损伤降低了19%。 橙汁这种对DNA的保护作用超出了维生素C的功能范围，这表明，橙汁的益处不仅仅来自维生素C。",
+   "evidence": [
+    {
+     "finding": "2中国香港专业教育学院（沙田分校）的研究人员进行了一项小规模但令人大开眼界的临床研究，以检验喝橙汁对DNA的保护作用。"
+    },
+    {
+     "finding": "研究人员招募了6名受试者，让他们每人喝1.75杯经过巴氏杀菌的橙汁，并且分别在饮用前和饮用两小时后采集他们的血液样本。"
+    },
+    {
+     "finding": "在另一次试验中，研究人员对同样的受试者重复了该试验，但这次给他们的是安慰剂饮料，由水、糖和维生素C片组成，而不是橙汁。"
+    },
+    {
+     "finding": "研究发现，喝橙汁确实提高了血液保护DNA的能力。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "橙子",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    },
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "3橙子以富含维生素C而闻名。 橙子含有许多生物活性物质，包括柚皮素和橙皮苷，它们也是抗氧化剂。 橙子含有膳食纤维，正如我们在第八章了解到的，膳食纤维对你的微生物组有益。",
+   "evidence": [],
+   "dosage": "每天1.5个（系统性红斑狼疮）",
+   "cautions": [],
+   "_coverage": "prose",
+   "dosages": [
+    {
+     "dose": "每天1.5个",
+     "disease": "系统性红斑狼疮",
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "name_cn": "蚝油",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "现在，你可以在炒菜时加入蚝油，将其用作调味剂和DNA保护剂。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "番木瓜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "花生酱",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "鼠尾草",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "西葫芦籽",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "芝麻酱",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "dna",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：DNA保护。",
+   "evidence": [
+    {
+     "finding": "41在这项研究中，“坚果和种子”包括杏仁、杏仁黄油和杏仁酱、巴西坚果、腰果和腰果酱、栗子、亚麻籽、榛子、夏威夷果、花生和花生酱、碧根果、松子、开心果、南瓜子、西葫芦籽、芝麻和芝麻酱、葵花子和核桃。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  },
+  {
+   "name_cn": "陈年大蒜",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "人们发现陈年大蒜是一种膳食补充剂，并保留了强大的生物活性物质，比如可以影响免疫系统的芹菜素。",
+   "evidence": [
+    {
+     "finding": "位于盖恩斯维尔的佛罗里达大学的研究人员研究了在感冒和流感季节，陈年大蒜对120名20多岁和30岁出头的健康男性和女性免疫系统的影响。"
+    },
+    {
+     "finding": "10研究人员让两组受试者分别服用放置了90天的陈年大蒜的提取物或安慰剂，并抽取他们的血液以分析免疫反应。"
+    },
+    {
+     "finding": "研究结束时，服用陈年大蒜提取物的那组受试者血液中循环的免疫T细胞和自然杀伤细胞明显多于服用安慰剂的那组。"
+    },
+    {
+     "finding": "这项研究表明，陈年大蒜与增强免疫细胞活性、减少疾病之间有很好的关联性。"
+    },
+    {
+     "finding": "这为研究陈年大蒜是否有助于增强接受免疫治疗的患者的抗癌免疫反应打开了大门。"
+    }
+   ],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "prose"
+  },
+  {
+   "name_cn": "黑莓干",
+   "aliases": [],
+   "systems": [
+    {
+     "system": "immunity",
+     "effect": null
+    }
+   ],
+   "why": "《吃出自愈力》将其列为支持以下健康防御系统的首选食物：免疫。",
+   "evidence": [],
+   "dosage": null,
+   "cautions": [],
+   "_coverage": "list-only"
+  }
+ ]
+}
